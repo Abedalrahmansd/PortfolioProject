@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSociety · Abedalrahman Saad</title>
+<meta name="description" content="SSociety: one Flutter app for a school class, with timetable, homework, chats, files and an AI study helper. Node.js API on my own server.">
+<meta property="og:title" content="SSociety · Abedalrahman Saad">
+<meta property="og:description" content="SSociety: one Flutter app for a school class, with timetable, homework, chats, files and an AI study helper. Node.js API on my own server.">
+<meta property="og:url" content="https://abedalrahman.dev/projects/ssociety">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=2">
+</head>
+<body class="page">
+<canvas class="sky" aria-hidden="true"></canvas>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<header class="nav">
+  <a class="nav__mark" href="/" aria-label="Abedalrahman Saad, home">AS</a>
+  <span></span>
+  <nav class="nav__links" aria-label="Main">
+    <a href="/#work"><span class="roll"><span>Work</span><span aria-hidden="true">Work</span></span></a>
+    <a href="/download"><span class="roll"><span>Apps</span><span aria-hidden="true">Apps</span></span></a>
+    <a href="/#contact"><span class="roll"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
+    <button class="theme" type="button" data-theme-toggle aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="theme-m"><rect width="24" height="24" fill="#fff"/><circle class="theme__bite" cx="17" cy="7" r="7" fill="#000"/></mask><circle class="theme__core" cx="12" cy="12" r="6" mask="url(#theme-m)"/><g class="theme__rays"><path d="M12 1.5v2.2M12 20.3v2.2M22.5 12h-2.2M3.7 12H1.5M19.4 4.6l-1.6 1.6M6.2 17.8l-1.6 1.6M19.4 19.4l-1.6-1.6M6.2 6.2 4.6 4.6"/></g></svg></button>
+    <button class="nav__k" type="button" data-palette aria-label="Open the command menu"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  </nav>
+</header>
+
+<main>
+  <header class="cs__hero wrap">
+    <div>
+      <a class="back" href="/#work"><span aria-hidden="true">←</span> All work</a>
+      <p class="kicker">Case study · 01</p>
+      <h1 class="cs__title" data-split>SSociety</h1>
+      <p class="cs__line" data-reveal>One app for a school class: timetable, homework, chats, files and an AI study helper, in English and Arabic.</p>
+      <p class="cs__status" data-reveal>Live on the web, not yet used by a school. Android APK; iOS and Windows are planned.</p>
+      <div class="cs__links" data-reveal><a class="btn" href="https://ssociety.abedalrahman.dev" target="_blank" rel="noopener">Open the web app <span aria-hidden="true">↗</span></a><a class="btn btn--ghost" href="/download#ssociety">Download for Android <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <div class="cs__fan" aria-hidden="false"><img src="/images/apps/ssociety/02-chat-room-dark-360.webp" data-shot="ssociety/02-chat-room|ssociety/02-chat-room" data-w="360" width="360" height="800" alt="SSociety class chat"><img src="/images/apps/ssociety/01-timetable-dark-360.webp" data-shot="ssociety/01-timetable|ssociety/01-timetable" data-w="360" width="360" height="800" alt="SSociety timetable"><img src="/images/apps/ssociety/03-pilot-dark-360.webp" data-shot="ssociety/03-pilot|ssociety/03-pilot" data-w="360" width="360" height="800" alt="Pilot, the AI helper"></div>
+  </header>
+  <div class="wrap"><dl class="cs__facts wrap-in" data-stagger><div><dt>78</dt><dd>Screens</dd></div><div><dt>172</dt><dd>API endpoints</dd></div><div><dt>414</dt><dd>Automated tests, all passing</dd></div><div><dt>2</dt><dd>Languages, with right-to-left Arabic</dd></div><div><dt>3</dt><dd>Form factors: phone, tablet, web</dd></div></dl></div>
+  <section class="cs__block wrap"><h2 data-reveal>What it <span>does</span></h2><div class="cs__text" data-reveal><p>SSociety puts a school grade’s timetable, homework, chats and files in one Flutter app for Android, tablets and the web. Students see today’s lessons and what’s due, chat in class, direct and subject rooms, ask questions anonymously, and study with Pilot, an AI helper that explains, quizzes and reads class files.</p>
+<ul>
+<li><b>Students:</b> a week timetable, homework with reminders and an exam study plan, chats with threads, polls, voice messages and scheduled messages, class files with a built-in PDF reader, and study sessions with focus rounds.</li>
+<li><b>Class admins:</b> approve join requests, suggested homework and files; slow mode, announcements-only and blocked words; reports and a moderation log.</li>
+<li><b>Teachers:</b> join with an invite, choose their subjects, set office hours and answer students’ questions.</li>
+<li><b>Managers:</b> a full web panel with a dashboard, users, classes and grades, CSV import that creates sign-in codes, Pilot usage and app versions.</li>
+</ul>
+<p>Everything works in English and Levantine Arabic, in light and dark, and keeps working offline from a local cache, with photos and voice notes waiting in an outbox until there’s a connection.</p></div></section>
+  <div class="cs__shots" data-stagger><figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety/01-timetable-dark-720.webp" data-full-shot="ssociety/01-timetable|ssociety/01-timetable"  data-fw="720"><img src="/images/apps/ssociety/01-timetable-dark-360.webp" data-shot="ssociety/01-timetable|ssociety/01-timetable" data-w="360" width="360" height="800" alt="The week timetable, placed by real lesson times" loading="lazy"></button><figcaption>The week timetable, placed by real lesson times</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety/02-chat-room-dark-720.webp" data-full-shot="ssociety/02-chat-room|ssociety/02-chat-room"  data-fw="720"><img src="/images/apps/ssociety/02-chat-room-dark-360.webp" data-shot="ssociety/02-chat-room|ssociety/02-chat-room" data-w="360" width="360" height="800" alt="Class chat: a pinned message, anonymous questions, a study session" loading="lazy"></button><figcaption>Class chat: a pinned message, anonymous questions, a study session</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety/03-pilot-dark-720.webp" data-full-shot="ssociety/03-pilot|ssociety/03-pilot"  data-fw="720"><img src="/images/apps/ssociety/03-pilot-dark-360.webp" data-shot="ssociety/03-pilot|ssociety/03-pilot" data-w="360" width="360" height="800" alt="Pilot, the AI helper (answer text from a local test stand-in)" loading="lazy"></button><figcaption>Pilot, the AI helper (answer text from a local test stand-in)</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety/04-calendar-dark-720.webp" data-full-shot="ssociety/04-calendar|ssociety/04-calendar"  data-fw="720"><img src="/images/apps/ssociety/04-calendar-dark-360.webp" data-shot="ssociety/04-calendar|ssociety/04-calendar" data-w="360" width="360" height="800" alt="Home with the month calendar and subject dots" loading="lazy"></button><figcaption>Home with the month calendar and subject dots</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety/05-chats-dark-720.webp" data-full-shot="ssociety/05-chats|ssociety/05-chats"  data-fw="720"><img src="/images/apps/ssociety/05-chats-dark-360.webp" data-shot="ssociety/05-chats|ssociety/05-chats" data-w="360" width="360" height="800" alt="One list for class, direct, group and school chats" loading="lazy"></button><figcaption>One list for class, direct, group and school chats</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety/06-files-dark-720.webp" data-full-shot="ssociety/06-files|ssociety/06-files"  data-fw="720"><img src="/images/apps/ssociety/06-files-dark-360.webp" data-shot="ssociety/06-files|ssociety/06-files" data-w="360" width="360" height="800" alt="Files by subject, with teacher-pinned previews" loading="lazy"></button><figcaption>Files by subject, with teacher-pinned previews</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety/12-home-arabic-dark-720.webp" data-fw="720"><img src="/images/apps/ssociety/12-home-arabic-dark-360.webp" width="360" height="800" alt="Home in Arabic, right to left" loading="lazy"></button><figcaption>Home in Arabic, right to left</figcaption></figure>
+<figure class="shot shot--wide"><button type="button" data-zoom data-full="/images/apps/ssociety/20-panel-dashboard-dark-1440.webp" data-full-shot="ssociety/20-panel-dashboard|ssociety/20-panel-dashboard"  data-fw="1440" data-wide><img src="/images/apps/ssociety/20-panel-dashboard-dark-720.webp" data-shot="ssociety/20-panel-dashboard|ssociety/20-panel-dashboard" data-w="720" width="720" height="450" alt="The manager panel on a computer" loading="lazy"></button><figcaption>The manager panel on a computer</figcaption></figure>
+<figure class="shot shot--wide"><button type="button" data-zoom data-full="/images/apps/ssociety/24-panel-import-dark-1440.webp" data-full-shot="ssociety/24-panel-import|ssociety/24-panel-import"  data-fw="1440" data-wide><img src="/images/apps/ssociety/24-panel-import-dark-720.webp" data-shot="ssociety/24-panel-import|ssociety/24-panel-import" data-w="720" width="720" height="450" alt="CSV import that creates sign-in codes" loading="lazy"></button><figcaption>CSV import that creates sign-in codes</figcaption></figure>
+<figure class="shot shot--wide"><button type="button" data-zoom data-full="/images/apps/ssociety/28-student-timetable-dark-1440.webp" data-full-shot="ssociety/28-student-timetable|ssociety/28-student-timetable"  data-fw="1440" data-wide><img src="/images/apps/ssociety/28-student-timetable-dark-720.webp" data-shot="ssociety/28-student-timetable|ssociety/28-student-timetable" data-w="720" width="720" height="450" alt="The student app on a computer" loading="lazy"></button><figcaption>The student app on a computer</figcaption></figure></div>
+  <section class="cs__block wrap"><h2 data-reveal>How it’s <span>built</span></h2><div class="cs__text" data-reveal><p>One Flutter codebase runs on phones, tablets and the web, with a side rail, two-pane layouts, keyboard shortcuts and right-click menus on bigger screens. The backend is a Node.js API that I designed and run myself.</p>
+<ul>
+<li><b>App:</b> Flutter and GetX, Hive for the offline cache, secure storage for tokens, Socket.io for live chat, Firebase Cloud Messaging for pushes, home-screen widgets on Android.</li>
+<li><b>API:</b> Node.js with Express 5, Sequelize and MySQL 8.4; JWT sessions that can be revoked, bcrypt, Joi validation, Helmet and rate limits.</li>
+<li><b>AI:</b> Google Gemini, called only from the server, with a daily limit per student.</li>
+<li><b>Hosting:</b> a locked-down Docker container (read-only, non-root, 384 MB) on my VPS behind Caddy and Cloudflare, S3-compatible file storage, deploys on every push to <code>main</code>, nightly encrypted backups.</li>
+<li><b>Tests:</b> 238 API tests and 176 app tests, including a contrast check, right-to-left layouts and large text.</li>
+</ul>
+<ul class="tags"><li>Flutter</li><li>Dart</li><li>GetX</li><li>Hive</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>Sequelize</li><li>Socket.io</li><li>Firebase</li><li>Gemini API</li><li>Docker</li></ul></div></section>
+  <section class="cs__block wrap"><h2 data-reveal>Engineering <span>stories</span></h2><div class="stories"><article class="story" data-reveal><h3>Anonymous questions that stay anonymous everywhere</h3><p>A question sent anonymously reaches classmates in four ways: lists, live socket events, push notifications and Pilot’s replies. One leak would reveal who asked. <b>Every path that sends a message to people now goes through one function</b>, which hides the sender from classmates while moderators, teachers and managers still see it. API tests cover each path.</p></article><article class="story" data-reveal><h3>A leaked AI key and holes in the roles</h3><p>In October 2026 I found that the AI key was inside every APK (Google had disabled it as leaked), anyone could sign up as an admin, and some responses included password hashes. <b>I moved the AI behind the API with daily limits per student</b>, made roles server-only, and stripped secrets from every response.</p></article><article class="story" data-reveal><h3>From three hosted services to one small server</h3><p>The API, database and files were spread across three free hosting services, and automatic deploys didn’t run. <b>Now everything runs on one VPS I control:</b> the API in a locked-down container next to MySQL and S3-compatible storage, deployed automatically when <code>main</code> changes, with nightly encrypted backups.</p></article></div></section>
+  <section class="cs__block wrap"><h2 data-reveal>Where it <span>stands</span></h2><div class="stands" data-reveal><p>SSociety is built and running, but no school uses it yet: the data on it is demo data. The web app is live; the newest Android version still has to be published as an update, push notifications need testing on real phones, and iOS and Windows builds are planned.</p></div></section>
+  <a class="cs__next wrap" href="/projects/onhand"><small>Next project</small><strong>Onhand <span aria-hidden="true">→</span></strong></a>
+</main>
+<footer class="foot wrap">
+  <p>Designed and built by <b>Abedalrahman Saad</b> · <a href="/#contact">hello@abedalrahman.dev</a></p>
+  <p>Self-hosted on my own server · © <span data-year>2026</span></p>
+</footer>
+
+<dialog class="palette" id="palette" aria-label="Command menu">
+  <input class="palette__input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-label="Command">
+  <ul class="palette__list" role="listbox"></ul>
+  <p class="palette__hint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</p>
+</dialog>
+<dialog class="viewer" id="viewer" aria-label="Screen viewer">
+  <img class="viewer__img" alt="">
+  <div class="viewer__bar">
+    <button type="button" data-step="-1" aria-label="Previous screen">←</button>
+    <p class="viewer__caption"></p>
+    <button type="button" data-step="1" aria-label="Next screen">→</button>
+    <form method="dialog"><button aria-label="Close">✕</button></form>
+  </div>
+</dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="/js/common.js?v=2"></script>
+<script src="/js/page.js?v=1"></script>
+</body>
+</html>

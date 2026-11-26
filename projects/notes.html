@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NotesApp · Abedalrahman Saad</title>
+<meta name="description" content="NotesApp: a bilingual Arabic and English Flutter notes app with an offline mode and an optional Laravel API.">
+<meta property="og:title" content="NotesApp · Abedalrahman Saad">
+<meta property="og:description" content="NotesApp: a bilingual Arabic and English Flutter notes app with an offline mode and an optional Laravel API.">
+<meta property="og:url" content="https://abedalrahman.dev/projects/notes">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=2">
+</head>
+<body class="page">
+<canvas class="sky" aria-hidden="true"></canvas>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<header class="nav">
+  <a class="nav__mark" href="/" aria-label="Abedalrahman Saad, home">AS</a>
+  <span></span>
+  <nav class="nav__links" aria-label="Main">
+    <a href="/#work"><span class="roll"><span>Work</span><span aria-hidden="true">Work</span></span></a>
+    <a href="/download"><span class="roll"><span>Apps</span><span aria-hidden="true">Apps</span></span></a>
+    <a href="/#contact"><span class="roll"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
+    <button class="theme" type="button" data-theme-toggle aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="theme-m"><rect width="24" height="24" fill="#fff"/><circle class="theme__bite" cx="17" cy="7" r="7" fill="#000"/></mask><circle class="theme__core" cx="12" cy="12" r="6" mask="url(#theme-m)"/><g class="theme__rays"><path d="M12 1.5v2.2M12 20.3v2.2M22.5 12h-2.2M3.7 12H1.5M19.4 4.6l-1.6 1.6M6.2 17.8l-1.6 1.6M19.4 19.4l-1.6-1.6M6.2 6.2 4.6 4.6"/></g></svg></button>
+    <button class="nav__k" type="button" data-palette aria-label="Open the command menu"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  </nav>
+</header>
+
+<main>
+  <header class="cs__hero wrap">
+    <div>
+      <a class="back" href="/#work"><span aria-hidden="true">←</span> All work</a>
+      <p class="kicker">Case study · 03</p>
+      <h1 class="cs__title" data-split>NotesApp</h1>
+      <p class="cs__line" data-reveal>A bilingual notes app that keeps notes on the phone or syncs them with an account.</p>
+      <p class="cs__status" data-reveal>Personal project, running on my phone. Online mode is experimental.</p>
+      <div class="cs__links" data-reveal><a class="btn" href="https://github.com/Abedalrahmansd/note_app_flutter" target="_blank" rel="noopener">View source <span aria-hidden="true">↗</span></a><a class="btn btn--ghost" href="/download#notes">Download for Android <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <div class="cs__fan" aria-hidden="false"><img src="/images/apps/notes/04-edit-note-dark-360.webp" data-shot="notes/04-edit-note|notes/10-edit-note" data-w="360" width="360" height="800" alt="NotesApp editor"><img src="/images/apps/notes/03-notes-list-dark-360.webp" data-shot="notes/03-notes-list|notes/09-notes-list" data-w="360" width="360" height="800" alt="NotesApp note list"><img src="/images/apps/notes/13-notes-list-english-light-360.webp" width="360" height="800" alt="NotesApp in English"></div>
+  </header>
+  <div class="wrap"><dl class="cs__facts wrap-in" data-stagger><div><dt>2</dt><dd>Languages, Arabic first</dd></div><div><dt>2</dt><dd>Storage modes, one screen</dd></div><div><dt>9</dt><dd>Note colours</dd></div><div><dt>5</dt><dd>Ways to sort</dd></div><div><dt>27</dt><dd>Automated tests</dd></div></dl></div>
+  <section class="cs__block wrap"><h2 data-reveal>What it <span>does</span></h2><div class="cs__text" data-reveal><p>NotesApp is a Flutter notes app built Arabic-first. It started in July 2025 as a client for my Laravel notes API and grew into an app with two modes: notes kept on the phone in a Hive database, or an account that syncs with the API.</p>
+<ul>
+<li><b>Writing:</b> bold, italic, underline, strikethrough and monospace with WhatsApp-style marks, shown live in the editor and on every card.</li>
+<li><b>Organising:</b> nine colours (the text flips to black or white to stay readable), pinning, archiving, search as you type, and five sort orders.</li>
+<li><b>Languages:</b> Arabic and English, switchable at any time. Each note picks its own text direction from what you type, so mixed notes line up correctly.</li>
+<li><b>Feel:</b> light, dark or system theme, an animated calligraphy splash, and a warning before you leave unsaved changes.</li>
+</ul></div></section>
+  <div class="cs__shots" data-stagger><figure class="shot"><button type="button" data-zoom data-full="/images/apps/notes/01-splash-dark-720.webp" data-fw="720"><img src="/images/apps/notes/01-splash-dark-360.webp" width="360" height="800" alt="The animated splash" loading="lazy"></button><figcaption>The animated splash</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/notes/02-connection-choice-dark-720.webp" data-fw="720"><img src="/images/apps/notes/02-connection-choice-dark-360.webp" width="360" height="800" alt="First launch: keep notes on the phone, or sign in" loading="lazy"></button><figcaption>First launch: keep notes on the phone, or sign in</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/notes/03-notes-list-dark-720.webp" data-full-shot="notes/03-notes-list|notes/09-notes-list"  data-fw="720"><img src="/images/apps/notes/03-notes-list-dark-360.webp" data-shot="notes/03-notes-list|notes/09-notes-list" data-w="360" width="360" height="800" alt="Notes with colours and formatting" loading="lazy"></button><figcaption>Notes with colours and formatting</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/notes/04-edit-note-dark-720.webp" data-full-shot="notes/04-edit-note|notes/10-edit-note"  data-fw="720"><img src="/images/apps/notes/04-edit-note-dark-360.webp" data-shot="notes/04-edit-note|notes/10-edit-note" data-w="360" width="360" height="800" alt="The editor, with formatting shown live" loading="lazy"></button><figcaption>The editor, with formatting shown live</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/notes/05-sort-sheet-dark-720.webp" data-fw="720"><img src="/images/apps/notes/05-sort-sheet-dark-360.webp" width="360" height="800" alt="Five ways to sort" loading="lazy"></button><figcaption>Five ways to sort</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/notes/08-search-dark-720.webp" data-fw="720"><img src="/images/apps/notes/08-search-dark-360.webp" width="360" height="800" alt="Search as you type" loading="lazy"></button><figcaption>Search as you type</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/notes/13-notes-list-english-light-720.webp" data-fw="720"><img src="/images/apps/notes/13-notes-list-english-light-360.webp" width="360" height="800" alt="The same app in English" loading="lazy"></button><figcaption>The same app in English</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/notes/12-settings-english-light-720.webp" data-fw="720"><img src="/images/apps/notes/12-settings-english-light-360.webp" width="360" height="800" alt="Settings: language and theme" loading="lazy"></button><figcaption>Settings: language and theme</figcaption></figure></div>
+  <section class="cs__block wrap"><h2 data-reveal>How it’s <span>built</span></h2><div class="cs__text" data-reveal><p>GetX handles state, navigation and dependency injection. The note screens depend on one controller interface with two implementations, one for the local Hive database and one for the REST API, and the app picks one at start-up.</p>
+<ul>
+<li><b>Offline mode:</b> Hive stores each note, and its key becomes the note’s ID, so one model serves both the database and the API.</li>
+<li><b>Online mode:</b> a Laravel REST API with token sign-in; the token is kept in secure storage.</li>
+<li><b>Formatting:</b> saved as light markup inside the note text, so neither the database nor the API needed a new field.</li>
+</ul>
+<ul class="tags"><li>Flutter</li><li>Dart</li><li>GetX</li><li>Hive</li><li>Laravel</li><li>REST API</li><li>Lottie</li><li>Arabic RTL</li></ul></div></section>
+  <section class="cs__block wrap"><h2 data-reveal>Engineering <span>stories</span></h2><div class="stories"><article class="story" data-reveal><h3>One screen, two storage back-ends</h3><p>The app began as an API-only client, and an offline mode shouldn’t mean building every screen twice. <b>The screens talk to an interface</b>; a Hive version and an API version implement it, and the binding picks one when the app starts.</p></article><article class="story" data-reveal><h3>Arabic first, with each note facing the right way</h3><p>Arabic runs right to left, English left to right, and one note can hold both. <b>The whole interface flips with the language</b>, and each title and body field sets its own direction from its content, so an Arabic note stays right-aligned even in the English interface.</p></article><article class="story" data-reveal><h3>A fake API and tests that found six bugs</h3><p>Online mode had never been tested without the real server. <b>I built an in-process fake of the API and wrote 27 tests</b>; they found error responses that crashed the decoder, lists that disagreed after pinning or deleting, a doubled <code>#</code> in colours, and failures that showed nothing. All are fixed.</p></article></div></section>
+  <section class="cs__block wrap"><h2 data-reveal>Where it <span>stands</span></h2><div class="stands" data-reveal><p>A personal project that runs on my phone; it isn’t published. Offline mode is the main way to use it. Online mode worked against my Laravel API locally and is marked experimental in the app; the API’s code stays private.</p></div></section>
+  <a class="cs__next wrap" href="/projects/sharara"><small>Next project</small><strong>Sharara <span aria-hidden="true">→</span></strong></a>
+</main>
+<footer class="foot wrap">
+  <p>Designed and built by <b>Abedalrahman Saad</b> · <a href="/#contact">hello@abedalrahman.dev</a></p>
+  <p>Self-hosted on my own server · © <span data-year>2026</span></p>
+</footer>
+
+<dialog class="palette" id="palette" aria-label="Command menu">
+  <input class="palette__input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-label="Command">
+  <ul class="palette__list" role="listbox"></ul>
+  <p class="palette__hint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</p>
+</dialog>
+<dialog class="viewer" id="viewer" aria-label="Screen viewer">
+  <img class="viewer__img" alt="">
+  <div class="viewer__bar">
+    <button type="button" data-step="-1" aria-label="Previous screen">←</button>
+    <p class="viewer__caption"></p>
+    <button type="button" data-step="1" aria-label="Next screen">→</button>
+    <form method="dialog"><button aria-label="Close">✕</button></form>
+  </div>
+</dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="/js/common.js?v=2"></script>
+<script src="/js/page.js?v=1"></script>
+</body>
+</html>

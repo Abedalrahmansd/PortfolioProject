@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abedalrahman Saad · Flutter Developer</title>
+<meta name="description" content="Abedalrahman Saad, a self-taught Flutter developer in Lebanon who builds whole apps: the screens, the API behind them and the server they run on.">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" type="image/png" sizes="32x32" href="../images/favicon/favicon-32x32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="concept.css?v=10">
+<script>document.documentElement.classList.add('js')</script>
+<script type="importmap">{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }</script>
+</head>
+<body>
+
+<!-- Loader: the monogram and a real counter while the phone's screens load -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__mark">AS</div>
+  <div class="loader__count"><span id="load-n">0</span>%</div>
+  <div class="loader__bar"><i></i></div>
+</div>
+
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="glow glow--b" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<canvas class="phone3d" id="phone3d" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="nav__mark" href="#top" aria-label="Back to top">AS</a>
+  <button class="nav__email" type="button" data-copy="aboudysaad@hotmail.com" aria-label="Copy my email address">
+    <span class="roll"><span>aboudysaad@hotmail.com</span><span aria-hidden="true">Click to copy</span></span>
+  </button>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#about"><span class="roll"><span>About</span><span aria-hidden="true">About</span></span></a>
+    <a href="#work"><span class="roll"><span>Work</span><span aria-hidden="true">Work</span></span></a>
+    <a href="#contact"><span class="roll"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
+    <button class="nav__k" type="button" data-palette aria-label="Open the command menu"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  </nav>
+</header>
+
+<aside class="rail rail--left" aria-label="Elsewhere">
+  <a href="https://github.com/Abedalrahmansd" aria-label="GitHub"><i class="ico" style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg)"></i></a>
+  <a href="https://linkedin.com/in/abedalrahmansd" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+  <a href="mailto:aboudysaad@hotmail.com" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+</aside>
+<a class="rail rail--right" href="../files/Abedalrahman_CV.pdf" download>Resume <span aria-hidden="true">↓</span></a>
+
+<main id="top">
+
+  <!-- 1 · Hero -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero__left">
+      <p class="hero__hi" data-in>Hello! I’m</p>
+      <h1 class="hero__name"><span class="line"><span>Abedalrahman</span></span><span class="line"><span>Saad</span></span></h1>
+    </div>
+    <div class="hero__right">
+      <p class="hero__role-a" data-in>Flutter</p>
+      <p class="hero__role-b"><span class="swap" aria-live="off"><span>Developer</span><span>Engineer</span><span>Builder</span><span>Developer</span></span></p>
+    </div>
+    <p class="hero__scroll" data-in><span>Scroll</span><i></i></p>
+  </section>
+
+  <!-- 2 · About: the phone slides left, the words light up -->
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="about__body">
+      <h2 class="kicker" id="about-h">About me</h2>
+      <p class="about__text" data-words>I’m a self-taught Flutter developer from Lebanon. I build whole apps on my own: the Flutter client people hold in their hand, the Node.js or Laravel API behind it, and the server it all runs on. I started with websites, learned to program in Python, found my place in Dart, and I still learn something new every day.</p>
+      <dl class="about__facts">
+        <div><dt>2</dt><dd>Apps shipped end to end</dd></div>
+        <div><dt>81</dt><dd>Real screens in SSociety</dd></div>
+        <div><dt>1</dt><dd>Server I run myself</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 3 · What I do: bracket cards that open on hover -->
+  <section class="do" aria-labelledby="do-h">
+    <h2 class="do__title" id="do-h"><span>What</span><span>I do</span></h2>
+    <div class="do__cards">
+      <article class="card" tabindex="0">
+        <i class="card__corner tl"></i><i class="card__corner tr"></i><i class="card__corner bl"></i><i class="card__corner br"></i>
+        <h3>Mobile apps</h3>
+        <p class="card__sub">One Flutter codebase for iOS and Android</p>
+        <div class="card__more"><div>
+          <p>Clean layers with GetX, offline-first storage, light and dark themes, role-based screens. From the first sketch to the store build.</p>
+          <p class="card__label">Skillset &amp; tools</p>
+          <ul class="tags"><li>Flutter</li><li>Dart</li><li>GetX</li><li>Clean Architecture</li><li>Hive</li><li>Shared Preferences</li><li>Provider</li><li>Bloc</li></ul>
+        </div></div>
+      </article>
+      <article class="card" tabindex="0">
+        <i class="card__corner tl"></i><i class="card__corner tr"></i><i class="card__corner bl"></i><i class="card__corner br"></i>
+        <h3>Backends &amp; APIs</h3>
+        <p class="card__sub">The part of the app nobody sees</p>
+        <div class="card__more"><div>
+          <p>REST APIs with JWT auth, real-time updates over Socket.io, MySQL schemas, and third-party services wired in properly.</p>
+          <p class="card__label">Skillset &amp; tools</p>
+          <ul class="tags"><li>Node.js</li><li>Laravel</li><li>PHP</li><li>MySQL</li><li>Socket.io</li><li>JWT</li><li>Supabase</li><li>Firebase</li></ul>
+        </div></div>
+      </article>
+      <article class="card" tabindex="0">
+        <i class="card__corner tl"></i><i class="card__corner tr"></i><i class="card__corner bl"></i><i class="card__corner br"></i>
+        <h3>Ship &amp; maintain</h3>
+        <p class="card__sub">Live, backed up, and kept fast</p>
+        <div class="card__more"><div>
+          <p>Docker on my own VPS, push-to-deploy with automatic rollback, nightly encrypted backups, then fixes and features after launch.</p>
+          <p class="card__label">Skillset &amp; tools</p>
+          <ul class="tags"><li>Docker</li><li>Caddy</li><li>Linux</li><li>Git</li><li>Backups</li><li>Performance</li></ul>
+        </div></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 4 · Journey: a line that fills as you read -->
+  <section class="journey" aria-labelledby="journey-h">
+    <h2 class="section-title" id="journey-h">My journey<br><span>so far</span></h2>
+    <div class="journey__list">
+      <div class="journey__line" aria-hidden="true"><i></i><b class="journey__dot"></b></div>
+      <article class="step"><div><h3>Always learning</h3><p>Next: deeper Laravel</p></div><b>Now</b><p>Every week something new: a library, a pattern, a better way to ship. Right now that is Laravel for full-stack work.</p></article>
+      <article class="step"><div><h3>SSociety</h3><p>Flutter · Node.js · MySQL</p></div><b>2026</b><p>A school app with three roles, live chat, files and an offline timetable. 81 real screens, one codebase.</p></article>
+      <article class="step"><div><h3>Notes</h3><p>Flutter · Hive · Laravel</p></div><b>2025</b><p>A notes app that works online and offline: one interface, two controllers, swapped at runtime.</p></article>
+      <article class="step"><div><h3>Backend</h3><p>PHP · SQL · Laravel</p></div><b data-confirm>20··</b><p>APIs in PHP, then Laravel; SQL, plus SQFLite, Hive and Shared Preferences on the phone.</p></article>
+      <article class="step"><div><h3>Dart &amp; Flutter</h3><p>Where I found my place</p></div><b data-confirm>20··</b><p>Cross-platform apps, Firebase, and state management with GetX, Provider and Bloc.</p></article>
+      <article class="step"><div><h3>Python, then the web</h3><p>Where it started</p></div><b data-confirm>20··</b><p>Websites first, then Python to understand how programming really works.</p></article>
+    </div>
+  </section>
+
+  <!-- 5 · Work: pinned, scrolls sideways -->
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="work__pin">
+      <h2 class="section-title work__title" id="work-h">My <span>work</span></h2>
+      <div class="work__track">
+        <article class="proj">
+          <div class="proj__head"><b>01</b><div><h3>SSociety</h3><p>Student app · Mobile</p></div></div>
+          <p class="proj__label">Tools and features</p>
+          <p class="proj__tools">Flutter, GetX, Node.js, MySQL, Socket.io, JWT, offline sync</p>
+          <a class="proj__visual proj__visual--fan" href="../project-ssociety.html" aria-label="Open the SSociety case study">
+            <img src="../images/screens-360/Student/Chats%20Screen/groupChatDark.jpg" width="360" height="800" alt="SSociety group chat" loading="lazy">
+            <img src="../images/screens-360/Student/Calender%20Screen/calenderScreenDayWithAgendaDark.jpg" width="360" height="800" alt="SSociety calendar with agenda" loading="lazy">
+            <img src="../images/screens-360/Student/FilesHub%20Screen/catagoriesDark.jpg" width="360" height="800" alt="SSociety file categories" loading="lazy">
+          </a>
+        </article>
+        <article class="proj">
+          <div class="proj__head"><b>02</b><div><h3>SSociety Manager</h3><p>Admin panel · Mobile</p></div></div>
+          <p class="proj__label">Tools and features</p>
+          <p class="proj__tools">Users, classes, assignments, files and app versions, all from the phone</p>
+          <a class="proj__visual proj__visual--fan" href="../project-ssociety.html" aria-label="Open the SSociety case study">
+            <img src="../images/screens-360/Manager/Users%20Screen/Screenshot_20260707-192902.jpg" width="360" height="800" alt="Manager panel: users" loading="lazy">
+            <img src="../images/screens-360/Manager/Home%20Page/Screenshot_20260707-192850.jpg" width="360" height="800" alt="Manager panel: home" loading="lazy">
+            <img src="../images/screens-360/Manager/Classes%20Screen/Screenshot_20260707-193042.jpg" width="360" height="800" alt="Manager panel: classes" loading="lazy">
+          </a>
+        </article>
+        <article class="proj">
+          <div class="proj__head"><b>03</b><div><h3>Notes</h3><p>Online + offline · Mobile</p></div></div>
+          <p class="proj__label">Tools and features</p>
+          <p class="proj__tools">Flutter, GetX, Hive, Laravel API, rich text, sync on reconnect</p>
+          <a class="proj__visual proj__visual--code" href="../project-notes.html" aria-label="Open the Notes case study">
+            <pre><code><span class="c">// notes/bindings.dart, the real code</span>
+<span class="k">if</span> (isOffline) {
+  Get.<span class="f">lazyPut</span>&lt;<span class="t">INoteController</span>&gt;(
+    () =&gt; <span class="t">OfflineNoteController</span>());
+} <span class="k">else</span> {
+  Get.<span class="f">lazyPut</span>&lt;<span class="t">INoteController</span>&gt;(
+    () =&gt; <span class="t">NoteController</span>());
+}</code></pre>
+          </a>
+        </article>
+        <article class="proj">
+          <div class="proj__head"><b>04</b><div><h3>This website</h3><p>Self-hosted · Web</p></div></div>
+          <p class="proj__label">Tools and features</p>
+          <p class="proj__tools">Docker, Caddy, Cloudflare, push-to-deploy with health checks and rollback</p>
+          <a class="proj__visual proj__visual--code" href="https://github.com/Abedalrahmansd/PortfolioProject" aria-label="See this website's source on GitHub">
+            <pre><code><span class="c"># state/autodeploy.log, my server</span>
+portfolio: <span class="f">building</span> PortfolioProject@64a8de9
+ Container infra-portfolio-1 <span class="t">Started</span>
+<span class="k">Deployed</span> portfolio
+portfolio: <span class="f">deployed</span> 64a8de9</code></pre>
+          </a>
+        </article>
+        <article class="proj proj--more">
+          <h3>Want to see more?</h3>
+          <p>Everything I build lives on GitHub.</p>
+          <a class="btn" href="https://github.com/Abedalrahmansd">See all on GitHub <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+      <div class="work__progress" aria-hidden="true">
+        <span class="work__count"><b>01</b> / 04</span>
+        <div class="work__bar"><i></i></div>
+        <span class="work__hint">Keep scrolling <span>→</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · Screens: the live thing, search the real app -->
+  <section class="screens" id="screens" aria-labelledby="screens-h">
+    <div class="screens__head">
+      <h2 class="section-title" id="screens-h">Look inside<br><span>SSociety</span></h2>
+      <p>81 real screens from the app. Type what you want to see; tap one to open it.</p>
+    </div>
+    <form class="screens__search" role="search">
+      <label class="visually-hidden" for="q">Search the screens</label>
+      <span class="screens__prompt" aria-hidden="true">›</span>
+      <input id="q" type="search" value="calendar dark" autocomplete="off" spellcheck="false">
+      <div class="screens__chips">
+        <button type="button" data-q="group chat">group chat</button>
+        <button type="button" data-q="manager files">manager files</button>
+        <button type="button" data-q="sign up">sign up</button>
+        <button type="button" data-q="profile light">profile light</button>
+      </div>
+    </form>
+    <p class="screens__count" id="search-count" aria-live="polite"></p>
+    <ul class="screens__grid" id="search-results"></ul>
+  </section>
+
+  <!-- 7 · Tech: a curved wall of real logos that leans toward the cursor -->
+  <section class="tech" aria-labelledby="tech-h">
+    <h2 class="tech__title" id="tech-h">Tech stack</h2>
+    <div class="tech__stage"><ul class="tech__wall" id="tech-wall"></ul></div>
+  </section>
+
+  <!-- 8 · Contact -->
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <h2 class="contact__name" id="contact-h"><span>Let’s build</span><span>your app</span></h2>
+    <div class="contact__grid">
+      <div class="contact__info">
+        <div><p class="kicker">Email</p><button class="contact__copy" type="button" data-copy="aboudysaad@hotmail.com">aboudysaad@hotmail.com <span>Copy</span></button></div>
+        <div><p class="kicker">Phone</p><a href="tel:+96171068431">+961 71 068 431</a></div>
+        <div><p class="kicker">Location</p><p>Lebanon · <span id="local-time">--:--</span> my time</p></div>
+      </div>
+      <ul class="contact__social">
+        <li><a href="https://github.com/Abedalrahmansd">GitHub <span>↗</span></a></li>
+        <li><a href="https://linkedin.com/in/abedalrahmansd">LinkedIn <span>↗</span></a></li>
+        <li><a href="mailto:aboudysaad@hotmail.com?subject=A%20project%20for%20you">Email <span>↗</span></a></li>
+        <li><a href="../files/Abedalrahman_CV.pdf" download>Resume <span>↓</span></a></li>
+      </ul>
+    </div>
+    <footer class="foot">
+      <p>Designed and built by <b>Abedalrahman Saad</b></p>
+      <p>Self-hosted on my own server · © <span data-year>2026</span></p>
+    </footer>
+  </section>
+</main>
+
+<!-- Command menu (Ctrl/⌘ + K) -->
+<dialog class="palette" id="palette" aria-label="Command menu">
+  <input class="palette__input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-label="Command">
+  <ul class="palette__list" role="listbox"></ul>
+  <p class="palette__hint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</p>
+</dialog>
+
+<dialog class="viewer" id="viewer" aria-label="Screen viewer">
+  <img class="viewer__img" alt="">
+  <div class="viewer__bar">
+    <button type="button" data-step="-1" aria-label="Previous screen">←</button>
+    <p class="viewer__caption"></p>
+    <button type="button" data-step="1" aria-label="Next screen">→</button>
+    <form method="dialog"><button aria-label="Close">✕</button></form>
+  </div>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="../assets/screens.js?v=1"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script type="module" src="concept.js?v=9"></script>
+</body>
+</html>

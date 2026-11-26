@@ -1,740 +1,312 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | Abedalrahman</title>
-    <meta name="description" content="Professional Flutter Developer specializing in cross-platform mobile applications with beautiful UI and excellent performance">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=3">
-    
-    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
-    <link rel="manifest" href="images/favicon/site.webmanifest">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abedalrahman Saad · Flutter Developer</title>
+<meta name="description" content="Abedalrahman Saad, a Flutter developer and first-year CS student at AUB. I build mobile apps end to end: Flutter on the phone, Laravel or Node.js behind it.">
+<meta property="og:title" content="Abedalrahman Saad · Flutter Developer">
+<meta property="og:description" content="First-year CS student at AUB. I build mobile apps end to end: Flutter on the phone, Laravel or Node.js behind it.">
+<meta property="og:url" content="https://abedalrahman.dev/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
+<link rel="manifest" href="/images/favicon/site.webmanifest">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=2">
+<script type="importmap">{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.min.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }</script>
 </head>
-<body>
-    <!-- Floating Navigation -->
-    <nav class="floating-nav">
-        <div class="nav-brand">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
-                <path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="currentColor" stroke-width="2"/>
-            </svg>
-            Abedalrahman
-        </div>
-        <div class="nav-links">
-            <a href="#home" class="nav-link">Home</a>
-            <a href="#about" class="nav-link">About</a>
-            <a href="#projects" class="nav-link">Projects</a>
-            <a href="#services" class="nav-link">Services</a>
-            <!-- <a href="#contact" class="nav-link">Contact</a> -->
-        </div>
-        <div class="nav-buttons">
-            <a href="files/Abedalrahman_CV.pdf" download class="btn btn-outline">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-                CV
-            </a>
-            <a href="#contact" class="btn btn-primary">Contact</a>
-        </div>
-        <button class="mobile-menu-btn" aria-label="Toggle menu">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-        </button>
-        
-        <!-- Mobile Menu -->
-        <div class="mobile-menu">
-            <div class="mobile-menu-content">
-                <a href="#home" class="mobile-nav-link">Home</a>
-                <a href="#about" class="mobile-nav-link">About</a>
-                <a href="#projects" class="mobile-nav-link">Projects</a>
-                <a href="#services" class="mobile-nav-link">Services</a>
-                <!-- <a href="#contact" class="mobile-nav-link">Contact</a> -->
-                <div class="mobile-buttons">
-                    <a href="files/Abedalrahman_CV.pdf" download class="btn btn-outline">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        Download CV
-                    </a>
-                    <a href="#contact" class="btn btn-primary">Contact Me</a>
-                </div>
-            </div>
-        </div>
-    </nav>
+<body class="home">
 
-    <!-- Hero Section -->
-    <section id="home" class="hero-section">
-        <div class="aurora-bg" aria-hidden="true">
-            <span class="aurora-blob aurora-blob-1"></span>
-            <span class="aurora-blob aurora-blob-2"></span>
-            <span class="aurora-blob aurora-blob-3"></span>
-            <span class="aurora-grid"></span>
-            <div class="code-chip code-chip-1"><span class="code-chip-dot"></span>class HomeScreen</div>
-            <div class="code-chip code-chip-2">&lt;Widget build&gt;</div>
-            <div class="code-chip code-chip-3"><span class="code-chip-dot"></span>setState(() {})</div>
-            <div class="code-chip code-chip-4">GetX&lt;Controller&gt;</div>
-        </div>
-        <div class="hero-content">
-            <div class="hero-avatar">
-                <svg width="140" height="140" viewBox="0 0 140 140" xmlns="http://www.w3.org/2000/svg" class="avatar-illustration">
-                    <defs>
-                        <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                            <stop offset="0%" stop-color="#15803d" />
-                            <stop offset="100%" stop-color="#84cc16" />
-                        </linearGradient>
-                    </defs>
-                    <circle cx="70" cy="70" r="65" fill="url(#avatarGrad)"/>
-                    <path d="M52 50 L32 70 L52 90" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M88 50 L108 70 L88 90" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
-                    <path d="M76 40 L64 100" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.85"/>
-                </svg>
-                <div class="avatar-status"></div>
-            </div>
-            
-            <h1 class="hero-title">
-                <span class="title-normal">Hello, I'm </span>
-                <span class="title-gradient">Abedalrahman</span>
-            </h1>
-            
-            <div class="hero-subtitle">
-                <h2>- <span class="typewriter" id="typewriter-role">Flutter Developer</span><span class="typewriter-cursor">|</span> -</h2>
-                <div class="hero-tags">
-                    <div class="tag">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M17 2H7C5.89543 2 5 2.89543 5 4V20C5 21.1046 5.89543 22 7 22H17C18.1046 22 19 21.1046 19 20V4C19 2.89543 18.1046 2 17 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M12 18H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span>Mobile App Expert</span>
-                    </div>
-                    <div class="tag">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M16 18L22 12L16 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M8 6L2 12L8 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span>Flutter Specialist</span>
-                    </div>
-                    <div class="tag">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                        <span>Performance Driven</span>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="hero-buttons">
-                <a href="#projects" class="btn btn-primary btn-large">
-                    View My Work
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                </a>
-                <a href="files/Abedalrahman_CV.pdf" download class="btn btn-outline btn-large">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        <path d="M12 15V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                    </svg>
-                    Download CV
-                </a>
-            </div>
-            <!-- remove for the glitch --> <!--  
-            <div class="hero-stats">
-                <div class="stat">
-                    <div class="stat-number">10+</div>
-                    <div class="stat-label">Projects</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-number">5+</div>
-                    <div class="stat-label">Years</div>
-                </div>
-                <div class="stat">
-                    <div class="stat-number">100%</div>
-                    <div class="stat-label">Satisfaction</div>
-                </div>
-            </div>
-        </div>
-         -->
-        <!-- Scroll Indicator -->
-        <!-- <div class="scroll-indicator">
-            <div class="scroll-mouse">
-                <div class="scroll-wheel"></div>
-            </div>
-        </div> 
-         -->  <!-- remove for the glitch -->
-       
-    </section>
+<!-- Loader: the monogram and a real counter while the phone's screens load -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__mark">AS</div>
+  <div class="loader__count"><span id="load-n">0</span>%</div>
+  <div class="loader__bar"><i></i></div>
+</div>
 
-    <!-- Tech Marquee -->
-    <div class="marquee-band">
-        <div class="marquee" aria-hidden="true">
-            <div class="marquee-track marquee-track-a">
-                <span class="marquee-item"><span class="marquee-dot"></span>Flutter</span>
-                <span class="marquee-item"><span class="marquee-dot"></span>Dart</span>
-                <span class="marquee-item"><span class="marquee-dot"></span>GetX</span>
-                <span class="marquee-item"><span class="marquee-dot"></span>Clean Architecture</span>
-                <span class="marquee-item"><span class="marquee-dot"></span>Node.js</span>
-                <span class="marquee-item"><span class="marquee-dot"></span>Laravel</span>
-            </div>
-        </div>
-        <div class="marquee marquee-reverse" aria-hidden="true">
-            <div class="marquee-track marquee-track-b">
-                <span class="marquee-item"><span class="marquee-dot"></span>MySQL</span>
-                <span class="marquee-item"><span class="marquee-dot"></span>Supabase</span>
-                <span class="marquee-item"><span class="marquee-dot"></span>Socket.io</span>
-                <span class="marquee-item"><span class="marquee-dot"></span>Firebase</span>
-                <span class="marquee-item"><span class="marquee-dot"></span>Arduino</span>
-                <span class="marquee-item"><span class="marquee-dot"></span>ESP32</span>
-            </div>
-        </div>
+<canvas class="sky" aria-hidden="true"></canvas>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="glow glow--b" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<canvas class="phone3d" id="phone3d" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a class="nav__mark" href="/" aria-label="Abedalrahman Saad, home">AS</a>
+  <button class="nav__email" type="button" data-copy="hello@abedalrahman.dev" aria-label="Copy my email address">
+    <span class="roll"><span>hello@abedalrahman.dev</span><span aria-hidden="true">Click to copy</span></span>
+  </button>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#about"><span class="roll"><span>About</span><span aria-hidden="true">About</span></span></a>
+    <a href="#work"><span class="roll"><span>Work</span><span aria-hidden="true">Work</span></span></a>
+    <a href="#contact"><span class="roll"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
+    <button class="theme" type="button" data-theme-toggle aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="theme-m"><rect width="24" height="24" fill="#fff"/><circle class="theme__bite" cx="17" cy="7" r="7" fill="#000"/></mask><circle class="theme__core" cx="12" cy="12" r="6" mask="url(#theme-m)"/><g class="theme__rays"><path d="M12 1.5v2.2M12 20.3v2.2M22.5 12h-2.2M3.7 12H1.5M19.4 4.6l-1.6 1.6M6.2 17.8l-1.6 1.6M19.4 19.4l-1.6-1.6M6.2 6.2 4.6 4.6"/></g></svg></button>
+    <button class="nav__k" type="button" data-palette aria-label="Open the command menu"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  </nav>
+</header>
+
+<aside class="rail rail--left" aria-label="Elsewhere">
+  <a href="https://github.com/Abedalrahmansd" aria-label="GitHub"><i class="ico" style="--i:url(https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/github.svg)"></i></a>
+  <a href="https://linkedin.com/in/abedalrahmansd" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.730v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg></a>
+  <a href="mailto:hello@abedalrahman.dev" aria-label="Email"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+</aside>
+<a class="rail rail--right" href="/files/Abedalrahman_CV.pdf" download>Resume <span aria-hidden="true">↓</span></a>
+
+<main id="top">
+
+  <!-- 1 · Hero -->
+  <section class="hero" aria-label="Introduction">
+    <div class="hero__left">
+      <p class="hero__hi" data-in>Hello! I’m</p>
+      <h1 class="hero__name"><span class="line"><span>Abedalrahman</span></span><span class="line"><span>Saad</span></span></h1>
+      <p class="hero__sub" data-in>First-year CS student at AUB. Open to internships, part-time and freelance work.</p>
     </div>
+    <div class="hero__right">
+      <p class="hero__role-a" data-in>Flutter</p>
+      <p class="hero__role-b"><span class="swap" aria-live="off"><span>Developer</span><span>Engineer</span><span>Builder</span><span>Developer</span></span></p>
+    </div>
+    <p class="hero__scroll" data-in><span>Scroll</span><i></i></p>
+  </section>
 
-    <!-- About Section -->
-    <section id="about" class="about-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">About Me</h2>
-                <p class="section-subtitle">Passionate Full-Stack Developer with expertise in building, learning, and creating practical solutions through code.
-                    <!-- Passionate Flutter developer with expertise in creating scalable, maintainable mobile applications</p> -->
-            </div>
-            
-            <div class="about-content">
-                <div class="about-left">
-                    <div class="card gradient-card">
-                        <div class="card-header">
-                            <h3 class="card-title">My Journey</h3>
-                        </div>
-                        <div class="card-content">
+  <!-- 2 · About: the phone slides left, the words light up -->
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="about__body">
+      <div class="about__top">
+        <figure class="photo" aria-label="Photo coming soon"><i class="card__corner tl"></i><i class="card__corner tr"></i><i class="card__corner bl"></i><i class="card__corner br"></i><span aria-hidden="true">AS</span></figure>
+        <h2 class="kicker" id="about-h">About me</h2>
+      </div>
+      <p class="about__text" data-words>I’m Abedalrahman, a first-year Computer Science student at the American University of Beirut, on a scholarship. I build mobile apps end to end: Flutter on the phone, Laravel or Node.js behind it, and the server it runs on. My father taught me HTML when I was twelve; I’ve been building things ever since. I’m curious, careful and intense about it: I’ll happily spend eight hours a day on an app, just because I love building it.</p>
+      <dl class="about__facts">
+        <div><dt>4</dt><dd>Flutter apps with my own backend</dd></div>
+        <div><dt>414</dt><dd>Automated tests in SSociety</dd></div>
+        <div><dt>2</dt><dd>Languages in my apps, Arabic included</dd></div>
+      </dl>
+    </div>
+  </section>
 
-                            <input type="checkbox" class="read-more-state" id="read-more" />
-                            <div class="content">
-                                <p>
-                                    My coding journey began with web development, then I explored Python to grasp programming fundamentals. 
-                                    I quickly moved to Dart and Flutter, building cross-platform apps, and learned Firebase for backend services.
-                                    <span class="read-more-target">
-                                    To strengthen my backend skills, I started building APIs with PHP and mastering SQL, along with local storage solutions like SQFLite, Hive, and Shared Preferences.
-                                    
-                                        I experimented with state management libraries such as GetX, Provider, and Bloc, and explored additional Flutter libraries to expand my toolkit. 
-                                        Recently, I've been diving into Laravel to enhance full-stack capabilities. 
-                                        I continue learning daily, updating my skills, and embracing new technologies to stay at the forefront of software development.
-                                    </span>
-                                    <label for="read-more" class="read-more-trigger">Read more</label>
-                                    <label for="read-more" class="read-less">Read less</label>
-                                </p>
-                            </div>
+  <!-- 3 · What I do: bracket cards that open on hover -->
+  <section class="do" aria-labelledby="do-h">
+    <h2 class="do__title" id="do-h"><span>What</span><span>I do</span></h2>
+    <div class="do__cards">
+      <article class="card" tabindex="0">
+        <i class="card__corner tl"></i><i class="card__corner tr"></i><i class="card__corner bl"></i><i class="card__corner br"></i>
+        <h3>Mobile apps</h3>
+        <p class="card__sub">One Flutter codebase, phone to desktop</p>
+        <div class="card__more"><div>
+          <p>Offline-first storage, light and dark themes, full right-to-left Arabic, and layouts for phones, tablets and the web. From the first screen to the release build.</p>
+          <p class="card__label">Skillset &amp; tools</p>
+          <ul class="tags"><li>Flutter</li><li>Dart</li><li>GetX</li><li>Riverpod</li><li>Provider</li><li>Bloc</li><li>Hive</li><li>Firebase</li><li>Offline-first</li><li>Arabic RTL</li></ul>
+        </div></div>
+      </article>
+      <article class="card" tabindex="0">
+        <i class="card__corner tl"></i><i class="card__corner tr"></i><i class="card__corner bl"></i><i class="card__corner br"></i>
+        <h3>Backends &amp; APIs</h3>
+        <p class="card__sub">The part of the app nobody sees</p>
+        <div class="card__more"><div>
+          <p>REST APIs with token auth, roles and rate limits, real-time chat over Socket.io, and databases I design myself. Tested before they ship.</p>
+          <p class="card__label">Skillset &amp; tools</p>
+          <ul class="tags"><li>Node.js</li><li>Express</li><li>Laravel</li><li>Sanctum</li><li>MySQL</li><li>MongoDB</li><li>Socket.io</li><li>JWT</li><li>REST</li><li class="tags__small">PHP</li></ul>
+        </div></div>
+      </article>
+      <article class="card" tabindex="0">
+        <i class="card__corner tl"></i><i class="card__corner tr"></i><i class="card__corner bl"></i><i class="card__corner br"></i>
+        <h3>Ship &amp; run</h3>
+        <p class="card__sub">Live, backed up, and kept fast</p>
+        <div class="card__more"><div>
+          <p>Docker on my own VPS behind Caddy and Cloudflare, push-to-deploy, nightly encrypted backups, then fixes and features after launch.</p>
+          <p class="card__label">Skillset &amp; tools</p>
+          <ul class="tags"><li>Docker</li><li>Caddy</li><li>Cloudflare</li><li>Linux</li><li>Git</li><li>Automated tests</li></ul>
+        </div></div>
+      </article>
+    </div>
+  </section>
 
-                                                    
+  <!-- 4 · How I build: the AI story -->
+  <section class="build" aria-labelledby="build-h">
+    <h2 class="section-title" id="build-h">How I <span>build</span></h2>
+    <ol class="build__steps">
+      <li><b>01</b><h3>By hand</h3><p>My first backends were plain PHP. They worked, not perfectly, and taught me how everything fits together.</p></li>
+      <li><b>02</b><h3>Copilot</h3><p>A helper when I was stuck. Often wrong, so I still built and debugged most of it myself.</p></li>
+      <li><b>03</b><h3>Claude</h3><p>A partner for UI, backend and logic, while I check and debug its work.</p></li>
+      <li><b>04</b><h3>Claude Code</h3><p>Today: AI-driven development. I plan, review, test and debug every change; the AI writes faster than I type.</p></li>
+    </ol>
+    <div class="build__line" aria-hidden="true"><i></i></div>
+    <p class="build__quote" data-words>AI makes me faster. It doesn’t make the decisions, and nothing ships until I’ve read it and tested it.</p>
+  </section>
 
-                            <div class="skills-tags">
-                                <!-- Programming Languages -->
-                                <span class="skill-tag">Dart</span>
-                                <span class="skill-tag">Flutter</span>
-                                <span class="skill-tag">Python</span>
-                                <span class="skill-tag">PHP</span>
-                                <span class="skill-tag">JavaScript</span>
-                                <!-- <span class="skill-tag">TypeScript</span> -->
-                                <!-- <span class="skill-tag">C++</span> -->
-                                <span class="skill-tag">SQL</span>
+  <!-- 5 · Journey: a line that fills as you read -->
+  <section class="journey" aria-labelledby="journey-h">
+    <h2 class="section-title" id="journey-h">My journey<br><span>so far</span></h2>
+    <div class="journey__list">
+      <div class="journey__line" aria-hidden="true"><i></i><b class="journey__dot"></b></div>
+      <article class="step"><div><h3>Computer Science at AUB</h3><p>Sep 2026 – 2029 · scholarship</p></div><b>Now</b><p>First year, learning Java. Updating my older apps with Claude Code, and building this site. Next: my first job in tech.</p></article>
+      <article class="step"><div><h3>Onhand, SSociety 3, my own server</h3><p>Flutter · Laravel · Node.js · Docker</p></div><b>2026</b><p>Onhand, an offline-first store app. SSociety rebuilt twice in one month. Everything moved to one VPS I run myself.</p></article>
+      <article class="step"><div><h3>Laravel and Node.js</h3><p>One app on each</p></div><b>2025</b><p>NotesApp’s API on Laravel; SSociety’s API on Node.js.</p></article>
+      <article class="step"><div><h3>Flutter, then SSociety</h3><p>Where I found my place</p></div><b>2023</b><p>Chose Flutter over React for its docs and reliability; Dart felt close to Python. Notes apps, a to-do app, trivia games, a debt manager, then a chat app that grew into SSociety. PHP and SQL alongside.</p></article>
+      <article class="step"><div><h3>Web and Arduino workshops</h3><p>Summers 2023 and 2024</p></div><b>2023</b><p>A portfolio page as the web final project. With a team, fixing a car for a competition; on my own, an LED memory game that gets longer every round.</p></article>
+      <article class="step"><div><h3>Python and App Inventor</h3><p>Learning to program</p></div><b>2021</b><p>Python basics, small tools with turtle, a little scraping. An MIT App Inventor workshop: an app that teaches children letters, flags and animal sounds.</p></article>
+      <article class="step"><div><h3>HTML &amp; CSS</h3><p>Where it started</p></div><b>Age 12</b><p>My father, a programmer, taught me the basics. A year later: my first website.</p></article>
+    </div>
+  </section>
 
-                                <!-- Frameworks & Libraries -->
-                                <span class="skill-tag">Laravel</span>
-                                <span class="skill-tag">Bootstrap</span>
-                                <!-- <span class="skill-tag">GetX</span> -->
-                                <!-- <span class="skill-tag">Provider</span> -->
-                                <!-- <span class="skill-tag">Bloc</span> -->
+  <!-- 6 · Work: pinned, scrolls sideways -->
+  <section class="work" id="work" aria-labelledby="work-h">
+    <div class="work__pin">
+      <h2 class="section-title work__title" id="work-h">My <span>work</span></h2>
+      <div class="work__track">
+        <article class="proj">
+          <div class="proj__head"><b>01</b><div><h3>SSociety</h3><p>School app · Android &amp; web</p></div></div>
+          <p class="proj__desc">One app for a school class: timetable, homework, chats, files and an AI study helper, in English and Arabic.</p>
+          <p class="proj__tools">Flutter · GetX · Node.js · Express · MySQL · Socket.io · Docker</p>
+          <a class="proj__visual proj__visual--fan" href="/projects/ssociety" aria-label="Open the SSociety case study">
+            <img data-shot="ssociety/02-chat-room" src="/images/apps/ssociety/02-chat-room-dark-360.webp" width="360" height="800" alt="SSociety class chat" loading="lazy">
+            <img data-shot="ssociety/01-timetable" src="/images/apps/ssociety/01-timetable-dark-360.webp" width="360" height="800" alt="SSociety week timetable" loading="lazy">
+            <img data-shot="ssociety/03-pilot" src="/images/apps/ssociety/03-pilot-dark-360.webp" width="360" height="800" alt="Pilot, the AI study helper" loading="lazy">
+          </a>
+          <p class="proj__links"><a href="/projects/ssociety">Case study <span>→</span></a><a href="https://ssociety.abedalrahman.dev" target="_blank" rel="noopener">Web app <span>↗</span></a><a href="/download#ssociety">Download <span>↓</span></a></p>
+        </article>
+        <article class="proj">
+          <div class="proj__head"><b>02</b><div><h3>Onhand</h3><p>Inventory app · Android</p></div></div>
+          <p class="proj__desc">Offline-first stock and sales for one store: scan items in and out, sell with no connection, hide costs from customers, print receipts and labels.</p>
+          <p class="proj__tools">Flutter · Riverpod · Laravel · Sanctum · MySQL · PDF</p>
+          <a class="proj__visual proj__visual--fan" href="/projects/onhand" aria-label="Open the Onhand case study">
+            <img src="/images/apps/onhand/02-product-page-360.webp" width="360" height="800" alt="Onhand product page" loading="lazy">
+            <img src="/images/apps/onhand/01-home-360.webp" width="360" height="800" alt="Onhand home with stock health" loading="lazy">
+            <img src="/images/apps/onhand/05-receipt-360.webp" width="360" height="800" alt="Onhand receipt" loading="lazy">
+          </a>
+          <p class="proj__links"><a href="/projects/onhand">Case study <span>→</span></a><a href="/download#onhand">Download <span>↓</span></a></p>
+        </article>
+        <article class="proj">
+          <div class="proj__head"><b>03</b><div><h3>NotesApp</h3><p>Notes app · Android</p></div></div>
+          <p class="proj__desc">A bilingual Arabic and English notes app with colours, rich-text formatting, and notes that stay on the phone or sync with an account.</p>
+          <p class="proj__tools">Flutter · GetX · Hive · Laravel REST API · Lottie</p>
+          <a class="proj__visual proj__visual--fan" href="/projects/notes" aria-label="Open the NotesApp case study">
+            <img data-shot="notes/04-edit-note|notes/10-edit-note" src="/images/apps/notes/04-edit-note-dark-360.webp" width="360" height="800" alt="NotesApp editor with formatting" loading="lazy">
+            <img data-shot="notes/03-notes-list|notes/09-notes-list" src="/images/apps/notes/03-notes-list-dark-360.webp" width="360" height="800" alt="NotesApp note list" loading="lazy">
+            <img src="/images/apps/notes/13-notes-list-english-light-360.webp" width="360" height="800" alt="NotesApp in English" loading="lazy">
+          </a>
+          <p class="proj__links"><a href="/projects/notes">Case study <span>→</span></a><a href="https://github.com/Abedalrahmansd/note_app_flutter" target="_blank" rel="noopener">Source <span>↗</span></a><a href="/download#notes">Download <span>↓</span></a></p>
+        </article>
+        <article class="proj">
+          <div class="proj__head"><b>04</b><div><h3>Sharara <em class="badge">In development</em></h3><p>Marketplace · Android</p></div></div>
+          <p class="proj__desc">A marketplace for small local shops: owners list products, customers fill one cart from several shops, and each order goes to the owner on WhatsApp.</p>
+          <p class="proj__tools">Flutter · GetX · Node.js · Express · MongoDB · JWT</p>
+          <a class="proj__visual proj__visual--fan" href="/projects/sharara" aria-label="Open the Sharara case study">
+            <img src="/images/apps/sharara/04-storefront-dark-360.webp" width="360" height="800" alt="Sharara shop storefront" loading="lazy">
+            <img src="/images/apps/sharara/02-home-feed-dark-360.webp" width="360" height="800" alt="Sharara home feed" loading="lazy">
+            <img src="/images/apps/sharara/07-cart-dark-360.webp" width="360" height="800" alt="Sharara cart grouped by shop" loading="lazy">
+          </a>
+          <p class="proj__links"><a href="/projects/sharara">Case study <span>→</span></a></p>
+        </article>
+        <article class="proj proj--small">
+          <h3>Smaller projects</h3>
+          <div class="mini">
+            <h4>Subscription Tracker API</h4>
+            <p class="mini__tools">Node.js · Express · MongoDB</p>
+            <p>A REST API that tracks subscriptions and emails reminders before each renewal. Later I audited it, wrote failing tests first, and fixed a sign-up crash and access holes; 20 tests pass.</p>
+            <a href="https://github.com/Abedalrahmansd/SubscriptionTracker" target="_blank" rel="noopener">Source <span>↗</span></a>
+          </div>
+          <div class="mini">
+            <h4>This website</h4>
+            <p class="mini__tools">HTML · GSAP · Three.js · Docker · Caddy</p>
+            <p>Self-hosted on my own server and deployed on every push.</p>
+            <a href="https://github.com/Abedalrahmansd/PortfolioProject" target="_blank" rel="noopener">Source <span>↗</span></a>
+          </div>
+        </article>
+        <article class="proj proj--more">
+          <h3>Want to see more?</h3>
+          <p>Everything public lives on GitHub.</p>
+          <a class="btn" href="https://github.com/Abedalrahmansd">See all on GitHub <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+      <div class="work__progress" aria-hidden="true">
+        <span class="work__count"><b>01</b> / 05</span>
+        <div class="work__bar"><i></i></div>
+        <span class="work__hint">Keep scrolling <span>→</span></span>
+      </div>
+    </div>
+  </section>
 
-                                <!-- Databases & Storage -->
-                                <span class="skill-tag">MySQL</span>
-                                <!-- <span class="skill-tag">Firestore</span> -->
-                                <!-- <span class="skill-tag">SQFLite</span> -->
-                                <span class="skill-tag">Hive</span>
-                                <span class="skill-tag">Shared Preferences</span>
+  <!-- 7 · Screens: search the real app -->
+  <section class="screens" id="screens" aria-labelledby="screens-h">
+    <div class="screens__head">
+      <h2 class="section-title" id="screens-h">Look inside<br><span>SSociety</span></h2>
+      <p>Real screens from SSociety 3, on a phone and on a computer. Type what you want to see; tap one to open it.</p>
+    </div>
+    <form class="screens__search" role="search">
+      <label class="visually-hidden" for="q">Search the screens</label>
+      <span class="screens__prompt" aria-hidden="true">›</span>
+      <input id="q" type="search" value="timetable" autocomplete="off" spellcheck="false">
+      <div class="screens__chips">
+        <button type="button" data-q="chat">chat</button>
+        <button type="button" data-q="ai helper">AI helper</button>
+        <button type="button" data-q="manager panel">manager panel</button>
+        <button type="button" data-q="arabic">Arabic</button>
+      </div>
+    </form>
+    <p class="screens__count" id="search-count" aria-live="polite"></p>
+    <ul class="screens__grid" id="search-results"></ul>
+  </section>
 
-                                <!-- Backend & APIs -->
-                                <span class="skill-tag">REST APIs</span>
-                                <!-- <span class="skill-tag">PHP APIs</span> -->
-                                <span class="skill-tag">Firebase</span>
+  <!-- 8 · Tech: a curved wall of real logos that leans toward the cursor -->
+  <section class="tech" aria-labelledby="tech-h">
+    <h2 class="tech__title" id="tech-h">Tech stack</h2>
+    <div class="tech__stage"><ul class="tech__wall" id="tech-wall"></ul></div>
+  </section>
 
-                                <!-- Architecture & Practices -->
-                                <span class="skill-tag">State Management</span>
-                                <span class="skill-tag">Clean Architecture</span>
-                                <!-- <span class="skill-tag">SOLID Principles</span> -->
-                                <!-- <span class="skill-tag">Offline-first Design</span> -->
-                                <!-- <span class="skill-tag">Problem Solving</span> -->
-                                <!-- <span class="skill-tag">Technical Writing</span> -->
-
-                                <!-- Tools & Hardware -->
-                                <span class="skill-tag">Git</span>
-                                <span class="skill-tag">Arduino</span>
-                                <!-- <span class="skill-tag">MPU-6050</span> -->
-                                <!-- <span class="skill-tag">RF Modules</span>   -->
-
-                                <!-- Design -->
-                                <span class="skill-tag">UI/UX Design</span>
-                            </div>
-
-                             <div class="signature">
-                                Always learning, always growing
-                            </div>
-
-                        </div>
-                    </div>
-                    
-                   
-                </div>
-                
-                <div class="about-right">
-                    <!-- 
-                    <div class="stats-grid">
-                        <div class="stat-card">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stat-icon primary">
-                                <path d="M16 18L22 12L16 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                <path d="M8 6L2 12L8 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                            <div class="stat-number">10+</div>
-                            <div class="stat-label">Projects Completed</div>
-                        </div>
-                        <div class="stat-card">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stat-icon accent">
-                                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                            <div class="stat-number">5+</div>
-                            <div class="stat-label">Years Experience</div>
-                        </div>
-                        <div class="stat-card">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stat-icon primary">
-                                <path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                <path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                            <div class="stat-number">100%</div>
-                            <div class="stat-label">Client Satisfaction</div>
-                        </div>
-                        <div class="stat-card">
-                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="stat-icon accent">
-                                <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                            <div class="stat-number">24/7</div>
-                            <div class="stat-label">Support Available</div>
-                        </div>
-                    </div>
-                     -->                
-                    <div class="skills-progress">
-                        <div class="skill-tier">
-                            <div class="skill-tier-label">
-                                <span class="tier-dot tier-core"></span>
-                                Core
-                            </div>
-                            <div class="skill-tier-items">
-                                <span class="skill-tag">Flutter</span>
-                                <span class="skill-tag">Dart</span>
-                                <span class="skill-tag">GetX</span>
-                                <span class="skill-tag">Clean Architecture</span>
-                            </div>
-                        </div>
-                        <div class="skill-tier">
-                            <div class="skill-tier-label">
-                                <span class="tier-dot tier-proficient"></span>
-                                Backend &amp; Data
-                            </div>
-                            <div class="skill-tier-items">
-                                <span class="skill-tag">Node.js</span>
-                                <span class="skill-tag">Laravel</span>
-                                <span class="skill-tag">MySQL</span>
-                                <span class="skill-tag">Supabase</span>
-                                <span class="skill-tag">REST APIs</span>
-                            </div>
-                        </div>
-                        <div class="skill-tier">
-                            <div class="skill-tier-label">
-                                <span class="tier-dot tier-working"></span>
-                                Working knowledge
-                            </div>
-                            <div class="skill-tier-items">
-                                <span class="skill-tag">Firebase</span>
-                                <span class="skill-tag">Socket.io</span>
-                                <span class="skill-tag">Arduino / ESP32</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="section-wave" aria-hidden="true">
-            <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0,32 C240,80 480,0 720,24 C960,48 1200,72 1440,24 L1440,80 L0,80 Z" fill="var(--wave-fill-projects)"></path>
-            </svg>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Featured Projects</h2>
-                <p class="section-subtitle">A showcase of my recent work and the technologies I've mastered</p>
-            </div>
-            
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image project-image-mock">
-                        <div class="browser-mock">
-                            <div class="browser-mock-bar">
-                                <span></span><span></span><span></span>
-                                <div class="browser-mock-url">abedalrahman.bilalsaad.com</div>
-                            </div>
-                            <div class="browser-mock-body">
-                                <div class="browser-mock-nav"></div>
-                                <div class="browser-mock-hero">
-                                    <div class="browser-mock-line w-60"></div>
-                                    <div class="browser-mock-line w-40"></div>
-                                </div>
-                                <div class="browser-mock-cards">
-                                    <div class="browser-mock-card"></div>
-                                    <div class="browser-mock-card"></div>
-                                    <div class="browser-mock-card"></div>
-                                </div>
-                            </div>
-                        </div>
-                         <div class="project-overlay">
-                            <a href="https://github.com/Abedalrahmansd/PortfolioProject" target="_blank" rel="noopener" class="view-project-btn">
-                                View Source
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-header">
-                            <h3 class="project-title">This Website</h3>
-                            <a href="https://github.com/Abedalrahmansd/PortfolioProject" target="_blank" rel="noopener" aria-label="View source on GitHub">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-link">
-                                    <path d="M18 13V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V8C3 7.46957 3.21071 6.96086 3.58579 6.58579C3.96086 6.21071 4.46957 6 5 6H11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M15 3H21V9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M10 14L21 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </a>
-                        </div>
-                        <p class="project-description">This portfolio, hand-built with no frontend framework — theming, lazy-loaded images, and scroll animations from scratch.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img data-src="images/noteApp_portfolio_main.jpg" src="images/placeholder.svg" alt="Notes Application" width="400" height="250" class="lazy-load">
-                         <div class="project-overlay">
-                            <a href="project-notes.html" class="view-project-btn" style="color:#7e22ce">
-                                View Project
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-header">
-                            <h3 class="project-title">Notes Application</h3>
-                            <a href="project-notes.html" aria-label="View project">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-link">
-                                    <path d="M18 13V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V8C3 7.46957 3.21071 6.96086 3.58579 6.58579C3.96086 6.21071 4.46957 6 5 6H11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M15 3H21V9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M10 14L21 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </a>
-                        </div>
-                        <p class="project-description">Amazing Notes Application that support Online and Offline Modes; and customizations</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Flutter</span>
-                            <span class="tech-tag">Hive</span>
-                            <span class="tech-tag">Laravel</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img data-src="images/SSociety_Portfolio_main.jpg" src="images/placeholder.svg" alt="SSociety" width="400" height="250" class="lazy-load">
-                         <div class="project-overlay">
-                            <a href="project-ssociety.html" class="view-project-btn" style="color:#3385f6">
-                                View Project
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <div class="project-header">
-                            <h3 class="project-title">SSociety | School Society</h3>
-                            <a href="project-ssociety.html" aria-label="View project">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="project-link">
-                                    <path d="M18 13V19C18 19.5304 17.7893 20.0391 17.4142 20.4142C17.0391 20.7893 16.5304 21 16 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V8C3 7.46957 3.21071 6.96086 3.58579 6.58579C3.96086 6.21071 4.46957 6 5 6H11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M15 3H21V9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    <path d="M10 14L21 3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                </svg>
-                            </a>
-                        </div>
-                        <p class="project-description">Fully functional school management application for high school students</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Flutter</span>
-                            <span class="tech-tag">GetX</span>
-                            <span class="tech-tag">Node.js</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="section-wave" aria-hidden="true">
-            <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0,48 C240,0 480,72 720,40 C960,8 1200,56 1440,32 L1440,80 L0,80 Z" fill="var(--wave-fill-services)"></path>
-            </svg>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services" class="services-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Services</h2>
-                <p class="section-subtitle">Comprehensive Flutter development services to bring your ideas to life</p>
-            </div>
-            
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M17 2H7C5.89543 2 5 2.89543 5 4V20C5 21.1046 5.89543 22 7 22H17C18.1046 22 19 21.1046 19 20V4C19 2.89543 18.1046 2 17 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M12 18H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Mobile App Development</h3>
-                    <p class="service-description">Custom Flutter applications for iOS and Android with native performance and beautiful UI.</p>
-                    <ul class="service-features">
-                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Cross-platform development</li>
-                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Native performance</li>
-                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Custom UI/UX design</li>
-                        <!-- <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>App store deployment</li> -->
-                    </ul>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M16 18L22 12L16 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M8 6L2 12L8 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">API Integration</h3>
-                    <p class="service-description">Seamless integration with REST APIs,<!--  GraphQL, --> and third-party services for dynamic functionality.</p>
-                    <ul class="service-features">
-                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>REST API integration</li>
-                        <!-- <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>GraphQL implementation</li> -->
-                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Third-party services</li>
-                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Real-time data sync</li>
-                    </ul>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                        </svg>
-                    </div>
-                    <h3 class="service-title">Maintenance & Support</h3>
-                    <p class="service-description">Ongoing support, updates, and maintenance to keep your app running smoothly and up-to-date.</p>
-                    <ul class="service-features">
-                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Bug fixes & updates</li>
-                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01L9 11.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Performance optimization</li>
-                        <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin/></svg>Feature enhancements</li>
-                        <!-- <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M22 11.08V12C21.9988 14.1564 21.3005 16.2547 20.0093 17.9818C18.7182 19.709 16.9033 20.9725 14.8354 21.5839C12.7674 22.1953 10.5573 22.1219 8.53447 21.3746C6.51168 20.6273 4.78465 19.2461 3.61096 17.4371C2.43727 15.628 1.87979 13.4881 2.02168 11.3363C2.16356 9.18455 2.99721 7.13631 4.39828 5.49706C5.79935 3.85781 7.69279 2.71537 9.79619 2.24013C11.8996 1.7649 14.1003 1.98232 16.07 2.85999" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin/></svg>Technical support</li> -->
-                    </ul>
-                </div>
-            </div>
-        </div>
-        <div class="section-wave" aria-hidden="true">
-            <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M0,24 C240,72 480,8 720,40 C960,72 1200,16 1440,48 L1440,80 L0,80 Z" fill="var(--wave-fill-contact)"></path>
-            </svg>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact-section">
-        <div class="container">
-            <div class="section-header">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Ready to start your next project? Let's discuss how I can help bring your ideas to life.</p>
-            </div>
-            
-            <div class="contact-content">
-                <div class="contact-info">
-                    <div class="card gradient-card">
-                        <div class="card-header">
-                            <h3 class="card-title">Let's Connect</h3>
-                        </div>
-                        <div class="card-content">
-                            <div class="contact-item">
-                                <div class="contact-icon">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                        <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    </svg>
-                                </div>
-                                <div class="contact-details">
-                                    <div class="contact-label">Email</div>
-                                    <div class="contact-value"><a href="mailto:aboudysaad@hotmail.com">aboudysaad@hotmail.com</a></div>
-                                </div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-icon">
-                                    <!-- <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M22 16.92V19C22 19.5304 21.7893 20.0391 21.4142 20.4142C21.0391 20.7893 20.5304 21 20 21H4C3.46957 21 2.96086 20.7893 2.58579 20.4142C2.21071 20.0391 2 19.5304 2 19V5C2 4.46957 2.21071 3.96086 2.58579 3.58579C2.96086 3.21071 3.46957 3 4 3H20C20.5304 3 21.0391 3.21071 21.4142 3.58579C21.7893 3.96086 22 4.46957 22 5V8.92" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                        <path d="M18 6H18.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                        <path d="M6 6H6.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                        <path d="M2 12H5.76C6.313 12 6.828 12.234 7.182 12.64L8.5 14.16C9.228 15.008 10.492 15.108 11.34 14.382L11.5 14.24C12.348 13.512 13.612 13.612 14.34 14.46L15.5 15.84C16.228 16.688 17.492 16.788 18.34 16.06L22 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    </svg> -->
-                                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M17 2H7C5.89543 2 5 2.89543 5 4V20C5 21.1046 5.89543 22 7 22H17C18.1046 22 19 21.1046 19 20V4C19 2.89543 18.1046 2 17 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                        <path d="M12 18H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    </svg>
-                                </div>
-                                <div class="contact-details">
-                                    <div class="contact-label">Phone</div>
-                                    <div class="contact-value"><a href="tel:+96171068431">+961 71 068 431</a></div>
-                                </div>
-                            </div>
-                            <div class="contact-item">
-                                <div class="contact-icon">
-                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M21 10C21 17 12 23 12 23C12 23 3 17 3 10C3 7.61305 3.94821 5.32387 5.63604 3.63604C7.32387 1.94821 9.61305 1 12 1C14.3869 1 16.6761 1.94821 18.364 3.63604C20.0518 5.32387 21 7.61305 21 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                        <path d="M12 13C13.6569 13 15 11.6569 15 10C15 8.34315 13.6569 7 12 7C10.3431 7 9 8.34315 9 10C9 11.6569 10.3431 13 12 13Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    </svg>
-                                </div>
-                                <div class="contact-details">
-                                    <div class="contact-label">Location</div>
-                                    <div class="contact-value">Available Worldwide</div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="social-links">
-                        <a href="https://github.com/Abedalrahmansd" target="_blank" class="btn btn-outline btn-icon" aria-label="GitHub">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M9 19C4 20.5 4 16.5 2 16M16 22V18.13C16.0375 17.6532 15.9731 17.1738 15.811 16.7238C15.6489 16.2738 15.3929 15.8634 15.06 15.52C18.2 15.17 21.5 13.98 21.5 8.52C21.4997 7.12383 20.9627 5.7812 20 4.77C20.4559 3.54851 20.4236 2.19835 19.91 0.999999C19.91 0.999999 18.73 0.649999 16 2.48C13.708 1.85882 11.292 1.85882 9 2.48C6.27 0.649999 5.09 0.999999 5.09 0.999999C4.57638 2.19835 4.54414 3.54851 5 4.77C4.03013 5.7887 3.49252 7.14346 3.5 8.55C3.5 13.97 6.8 15.16 9.94 15.55C9.611 15.89 9.35726 16.2954 9.19531 16.7399C9.03335 17.1844 8.96681 17.6581 9 18.13V22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </a>
-                        <a href="https://linkedin.com/in/abedalrahmansd" target="_blank" class="btn btn-outline btn-icon" aria-label="LinkedIn">
-                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                <path d="M6 9H2V21H6V9Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                <path d="M4 6C5.10457 6 6 5.10457 6 4C6 2.89543 5.10457 2 4 2C2.89543 2 2 2.89543 2 4C2 5.10457 2.89543 6 4 6Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </a>
-                    </div>
-                </div>
-                
-                <div class="contact-form-container">
-                    <div class="card gradient-card">
-                        <div class="card-header">
-                            <h3 class="card-title">Send a Message</h3>
-                            <p class="card-subtitle">I'll get back to you within 24 hours</p>
-                        </div>
-                        <div class="card-content">
-                            <form class="contact-form">
-                                <div class="form-row">
-                                    <div class="form-group">
-                                        <label for="firstName">First Name</label>
-                                        <input type="text" id="firstName" placeholder="John" required>
-                                    </div>
-                                    <div class="form-group">
-                                        <label for="lastName">Last Name</label>
-                                        <input type="text" id="lastName" placeholder="Doe" required>
-                                    </div>
-                                </div>
-                                <div class="form-group">
-                                    <label for="email">Email</label>
-                                    <input type="email" id="email" placeholder="john@example.com" required>
-                                </div>
-                                <div class="form-group">
-                                    <label for="message">Message</label>
-                                    <textarea id="message" rows="4" placeholder="Tell me about your project..." required></textarea>
-                                </div>
-                                <button type="submit" class="btn btn-primary btn-full">
-                                    Send Message
-                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                                    </svg>
-                                </button>
-                            </form>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
-                        <path d="M12 15C13.6569 15 15 13.6569 15 12C15 10.3431 13.6569 9 12 9C10.3431 9 9 10.3431 9 12C9 13.6569 10.3431 15 12 15Z" stroke="currentColor" stroke-width="2"/>
-                    </svg>
-                    Abedalrahman
-                </div>
-                <p class="footer-text">© 2025 Abedalrahman. All rights reserved. Built with passion and Flutter.</p>
-                <div class="footer-links">
-                    <a href="#home">Home</a>
-                    <a href="#about">About</a>
-                    <a href="#projects">Projects</a>
-                    <a href="#contact">Contact</a>
-                </div>
-            </div>
-        </div>
+  <!-- 9 · Contact -->
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <h2 class="contact__name" id="contact-h"><span>Let’s work</span><span>together</span></h2>
+    <p class="contact__lead">Open to internships, part-time and freelance work, remote from Lebanon.</p>
+    <div class="contact__grid">
+      <div class="contact__info">
+        <div><p class="kicker">Email</p><button class="contact__copy" type="button" data-copy="hello@abedalrahman.dev">hello@abedalrahman.dev <span>Copy</span></button></div>
+        <div><p class="kicker">Location</p><p>Lebanon · <span data-time>--:--</span> my time</p></div>
+      </div>
+      <ul class="contact__social">
+        <li><a href="https://github.com/Abedalrahmansd">GitHub <span>↗</span></a></li>
+        <li><a href="https://linkedin.com/in/abedalrahmansd">LinkedIn <span>↗</span></a></li>
+        <li><a href="mailto:hello@abedalrahman.dev">Email <span>↗</span></a></li>
+        <li><a href="/files/Abedalrahman_CV.pdf" download>Resume <span>↓</span></a></li>
+      </ul>
+    </div>
+    <footer class="foot">
+      <p>Designed and built by <b>Abedalrahman Saad</b></p>
+      <p>Self-hosted on my own server · © <span data-year>2026</span></p>
     </footer>
+  </section>
+</main>
 
-    <!-- Theme Toggle -->
-    <div class="fab-stack">
-        <svg class="progress-ring" width="58" height="58" viewBox="0 0 58 58" aria-hidden="true">
-            <circle class="progress-ring-track" cx="29" cy="29" r="20" fill="none" stroke-width="2"/>
-            <circle class="progress-ring-fill" cx="29" cy="29" r="20" fill="none" stroke-width="2"/>
-        </svg>
-        <button class="theme-toggle" aria-label="Toggle theme">
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="theme-icon-light">
-                <path d="M12 17C14.7614 17 17 14.7614 17 12C17 9.23858 14.7614 7 12 7C9.23858 7 7 9.23858 7 12C7 14.7614 9.23858 17 12 17Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M12 1V3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M12 21V23" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M4.22 4.22L5.64 5.64" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M18.36 18.36L19.78 19.78" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M1 12H3" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M21 12H23" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M4.22 19.78L5.64 18.36" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M18.36 5.64L19.78 4.22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" class="theme-icon-dark" style="display: none;">
-                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-        </button>
-    </div>
+<!-- Command menu (Ctrl/⌘ + K) -->
+<dialog class="palette" id="palette" aria-label="Command menu">
+  <input class="palette__input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-label="Command">
+  <ul class="palette__list" role="listbox"></ul>
+  <p class="palette__hint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</p>
+</dialog>
 
-<script src="script.js?v=3"></script>
+<dialog class="viewer" id="viewer" aria-label="Screen viewer">
+  <img class="viewer__img" alt="">
+  <div class="viewer__bar">
+    <button type="button" data-step="-1" aria-label="Previous screen">←</button>
+    <p class="viewer__caption"></p>
+    <button type="button" data-step="1" aria-label="Next screen">→</button>
+    <form method="dialog"><button aria-label="Close">✕</button></form>
+  </div>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="/js/common.js?v=2"></script>
+<script type="module" src="/js/home.js?v=7"></script>
 </body>
 </html>

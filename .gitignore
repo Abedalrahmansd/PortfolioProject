@@ -1,0 +1,6 @@
+
+# Private notes for the redesign (personal answers, app briefs): never commit or serve
+brief/
+
+# Local test copy of the server-only downloads folder (APKs + releases.json live on the server)
+dl/

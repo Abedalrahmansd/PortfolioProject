@@ -17,3 +17,7 @@ README.md
 # Gallery tooling: kept in the repo, not served
 scripts/
 manifest-builder.html
+# Private notes for the redesign
+brief/
+dl/
+concept/

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Onhand · Abedalrahman Saad</title>
+<meta name="description" content="Onhand: an offline-first Flutter inventory app for one store owner, with a Laravel API on my own server.">
+<meta property="og:title" content="Onhand · Abedalrahman Saad">
+<meta property="og:description" content="Onhand: an offline-first Flutter inventory app for one store owner, with a Laravel API on my own server.">
+<meta property="og:url" content="https://abedalrahman.dev/projects/onhand">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=2">
+</head>
+<body class="page">
+<canvas class="sky" aria-hidden="true"></canvas>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<header class="nav">
+  <a class="nav__mark" href="/" aria-label="Abedalrahman Saad, home">AS</a>
+  <span></span>
+  <nav class="nav__links" aria-label="Main">
+    <a href="/#work"><span class="roll"><span>Work</span><span aria-hidden="true">Work</span></span></a>
+    <a href="/download"><span class="roll"><span>Apps</span><span aria-hidden="true">Apps</span></span></a>
+    <a href="/#contact"><span class="roll"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
+    <button class="theme" type="button" data-theme-toggle aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="theme-m"><rect width="24" height="24" fill="#fff"/><circle class="theme__bite" cx="17" cy="7" r="7" fill="#000"/></mask><circle class="theme__core" cx="12" cy="12" r="6" mask="url(#theme-m)"/><g class="theme__rays"><path d="M12 1.5v2.2M12 20.3v2.2M22.5 12h-2.2M3.7 12H1.5M19.4 4.6l-1.6 1.6M6.2 17.8l-1.6 1.6M19.4 19.4l-1.6-1.6M6.2 6.2 4.6 4.6"/></g></svg></button>
+    <button class="nav__k" type="button" data-palette aria-label="Open the command menu"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  </nav>
+</header>
+
+<main>
+  <header class="cs__hero wrap">
+    <div>
+      <a class="back" href="/#work"><span aria-hidden="true">←</span> All work</a>
+      <p class="kicker">Case study · 02</p>
+      <h1 class="cs__title" data-split>Onhand</h1>
+      <p class="cs__line" data-reveal>Offline-first inventory, sales and stock for one store owner.</p>
+      <p class="cs__status" data-reveal>Working v1 on Android. Not in a store yet.</p>
+      <div class="cs__links" data-reveal><a class="btn" href="/download#onhand">Download for Android <span aria-hidden="true">↓</span></a></div>
+    </div>
+    <div class="cs__fan" aria-hidden="false"><img src="/images/apps/onhand/02-product-page-360.webp" width="360" height="800" alt="Onhand product page"><img src="/images/apps/onhand/01-home-360.webp" width="360" height="800" alt="Onhand home"><img src="/images/apps/onhand/05-receipt-360.webp" width="360" height="800" alt="Onhand receipt"></div>
+  </header>
+  <div class="wrap"><dl class="cs__facts wrap-in" data-stagger><div><dt>13</dt><dd>Screens</dd></div><div><dt>31</dt><dd>API endpoints</dd></div><div><dt>~380</dt><dd>Automated test cases in the app</dd></div><div><dt>0</dt><dd>Bars of signal needed to sell</dd></div><div><dt>2.5</dt><dd>Months, Aug to Nov 2026</dd></div></dl></div>
+  <section class="cs__block wrap"><h2 data-reveal>What it <span>does</span></h2><div class="cs__text" data-reveal><p>Onhand is a Flutter inventory app for a single store owner. Stock is a ledger of movements recorded by scanning: sales, purchases, returns, damage and counts. Everything a shop needs at the counter works offline.</p>
+<ul>
+<li><b>Sell and receive:</b> one item at a time or in a batch, pay-later sales, warranty and serial or IMEI tracking, and a warning before you sell more than you have.</li>
+<li><b>Costs stay private:</b> purchase costs show as a letter code from a secret word, revealed only after the phone’s fingerprint, face or PIN.</li>
+<li><b>Paperwork:</b> 80 mm PDF receipts with warranty dates, barcode label sheets (24, 40 or 65 per A4 page) and a restock list to share.</li>
+<li><b>Insight:</b> sales and profit reports, best sellers and slow movers, stock value, and a pay-later ledger.</li>
+</ul>
+<p>The store picks its own main and second currency.</p></div></section>
+  <div class="cs__shots" data-stagger><figure class="shot"><button type="button" data-zoom data-full="/images/apps/onhand/01-home-720.webp" data-fw="720"><img src="/images/apps/onhand/01-home-360.webp" width="360" height="800" alt="Home: products with a stock-health header" loading="lazy"></button><figcaption>Home: products with a stock-health header</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/onhand/02-product-page-720.webp" data-fw="720"><img src="/images/apps/onhand/02-product-page-360.webp" width="360" height="800" alt="A product, its cost code and stock" loading="lazy"></button><figcaption>A product, its cost code and stock</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/onhand/03-oversell-warning-720.webp" data-fw="720"><img src="/images/apps/onhand/03-oversell-warning-360.webp" width="360" height="800" alt="A warning before selling more than you have" loading="lazy"></button><figcaption>A warning before selling more than you have</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/onhand/04-batch-sell-720.webp" data-fw="720"><img src="/images/apps/onhand/04-batch-sell-360.webp" width="360" height="800" alt="Selling several items at once" loading="lazy"></button><figcaption>Selling several items at once</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/onhand/05-receipt-720.webp" data-fw="720"><img src="/images/apps/onhand/05-receipt-360.webp" width="360" height="800" alt="An 80 mm PDF receipt" loading="lazy"></button><figcaption>An 80 mm PDF receipt</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/onhand/06-reports-profit-720.webp" data-fw="720"><img src="/images/apps/onhand/06-reports-profit-360.webp" width="360" height="800" alt="Reports, with profit unlocked" loading="lazy"></button><figcaption>Reports, with profit unlocked</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/onhand/07-sync-waiting-720.webp" data-fw="720"><img src="/images/apps/onhand/07-sync-waiting-360.webp" width="360" height="800" alt="Offline: changes wait to sync" loading="lazy"></button><figcaption>Offline: changes wait to sync</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/onhand/08-sync-queue-list-720.webp" data-fw="720"><img src="/images/apps/onhand/08-sync-queue-list-360.webp" width="360" height="800" alt="The queue of waiting changes" loading="lazy"></button><figcaption>The queue of waiting changes</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/onhand/09-sync-cant-reach-720.webp" data-fw="720"><img src="/images/apps/onhand/09-sync-cant-reach-360.webp" width="360" height="800" alt="When the server can’t be reached" loading="lazy"></button><figcaption>When the server can’t be reached</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/onhand/extra-pay-later-720.webp" data-fw="720"><img src="/images/apps/onhand/extra-pay-later-360.webp" width="360" height="800" alt="The pay-later ledger" loading="lazy"></button><figcaption>The pay-later ledger</figcaption></figure></div>
+  <section class="cs__block wrap"><h2 data-reveal>How it’s <span>built</span></h2><div class="cs__text" data-reveal><p>The app is Flutter with Riverpod and a repository layer: a cached repository wraps the API one, so screens read from memory and the cache first. The backend is a Laravel 12 API with Sanctum tokens and MySQL, running in Docker on my VPS.</p>
+<ul>
+<li><b>Offline:</b> new products and stock movements apply on the phone at once, wait in an ordered queue per account, and replay when the connection returns.</li>
+<li><b>Security:</b> the token lives in secure storage, release builds refuse plain HTTP, sign-out clears every cache, and the app respects the server’s rate limits.</li>
+<li><b>Interface:</b> my own design system with bundled fonts and motion that turns off when the phone asks for reduced motion.</li>
+</ul>
+<ul class="tags"><li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Laravel</li><li>Sanctum</li><li>MySQL</li><li>Barcode scanning</li><li>PDF</li><li>Offline-first</li><li>Docker</li></ul></div></section>
+  <section class="cs__block wrap"><h2 data-reveal>Engineering <span>stories</span></h2><div class="stories"><article class="story" data-reveal><h3>Selling offline without saving twice</h3><p>A sale made with no signal must reach the server exactly once, even if the app resends it after a timeout. <b>Each change carries its own ID from the phone, so the server can safely ignore a repeat</b>; changes replay in order, and temporary IDs for new products are swapped for the server’s once they sync.</p></article><article class="story" data-reveal><h3>Hiding margins at the counter</h3><p>A customer standing next to the owner shouldn’t see what an item cost. <b>Costs show as letters from a secret ten-letter word</b>, and the real number appears only while you hold it, after fingerprint, face or phone PIN, with an app PIN and lockout as a fallback.</p></article><article class="story" data-reveal><h3>Scanning that doesn’t create junk</h3><p>Phone cameras misread barcodes, and every misread offered to create a new product. <b>Unknown codes now need three matching reads</b>, check digits are verified, and only real product barcode formats are accepted.</p></article></div></section>
+  <section class="cs__block wrap"><h2 data-reveal>Where it <span>stands</span></h2><div class="stands" data-reveal><p>Onhand works on Android and was tested on a real phone. Only I have used it, and it isn’t in a store yet. It’s English only with a light theme, and reports, photos and the pay-later ledger need a connection. The screenshots show a demo store with made-up products.</p></div></section>
+  <a class="cs__next wrap" href="/projects/notes"><small>Next project</small><strong>NotesApp <span aria-hidden="true">→</span></strong></a>
+</main>
+<footer class="foot wrap">
+  <p>Designed and built by <b>Abedalrahman Saad</b> · <a href="/#contact">hello@abedalrahman.dev</a></p>
+  <p>Self-hosted on my own server · © <span data-year>2026</span></p>
+</footer>
+
+<dialog class="palette" id="palette" aria-label="Command menu">
+  <input class="palette__input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-label="Command">
+  <ul class="palette__list" role="listbox"></ul>
+  <p class="palette__hint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</p>
+</dialog>
+<dialog class="viewer" id="viewer" aria-label="Screen viewer">
+  <img class="viewer__img" alt="">
+  <div class="viewer__bar">
+    <button type="button" data-step="-1" aria-label="Previous screen">←</button>
+    <p class="viewer__caption"></p>
+    <button type="button" data-step="1" aria-label="Next screen">→</button>
+    <form method="dialog"><button aria-label="Close">✕</button></form>
+  </div>
+</dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="/js/common.js?v=2"></script>
+<script src="/js/page.js?v=1"></script>
+</body>
+</html>
