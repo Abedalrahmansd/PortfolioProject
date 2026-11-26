@@ -14,6 +14,9 @@
   // Safety net: if the page's own script fails, never leave the visitor on the loader.
   setTimeout(() => { if (!html.classList.contains('is-ready')) $('.loader')?.remove(); }, 9000);
 
+  // Links to other sites open in a new tab, so the portfolio stays open behind them.
+  $$('a[href^="http"]').forEach((a) => { if (a.host !== location.host) { a.target = '_blank'; a.rel = 'noopener'; } });
+
   // ── Small things ──
   $$('[data-year]').forEach((el) => { el.textContent = new Date().getFullYear(); });
   const times = $$('[data-time]');

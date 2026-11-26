@@ -524,7 +524,7 @@ html:not(.js) .work__progress { display: none; }
 .story p { grid-column: 2; color: var(--muted); }
 .story p b { color: var(--ink); font-weight: 500; }
 .stands { padding: 30px 32px; border: 1px solid var(--line); border-left: 3px solid var(--accent); background: rgb(var(--panel) / .6); border-radius: 4px 14px 14px 4px; }
-.cs__next { display: block; margin-top: 18vh; padding: 9vh 0 8vh; border-top: 1px solid var(--line); }
+.cs__next { display: block; margin-top: 18vh; padding-block: 9vh 8vh; border-top: 1px solid var(--line); }
 .cs__next small { display: block; font: 500 13px var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
 .cs__next strong { display: flex; align-items: center; gap: .3em; font-size: clamp(52px, 9vw, 160px); font-weight: 700; letter-spacing: -0.055em; line-height: 1; text-transform: uppercase; transition: color .3s; }
 .cs__next strong span { transition: transform .5s var(--ease-out); }
