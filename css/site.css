@@ -449,7 +449,8 @@ html:not(.js) .build__line i { transform: none; }
 .proj__desc { margin-top: clamp(12px, 2.2vh, 22px); font-size: 16px; line-height: 1.5; min-height: 4.5em; }
 .proj__tools { font-family: var(--mono); font-size: 12px; letter-spacing: .02em; min-height: 0; margin-top: 10px; }
 .proj__visual { height: clamp(130px, 27vh, 300px); }
-.proj__links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: clamp(12px, 2vh, 20px); font-size: 14px; font-weight: 500; }
+.proj__note { margin-top: 10px; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.proj__links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: auto; padding-top: clamp(12px, 2vh, 20px); font-size: 14px; font-weight: 500; }
 .proj__links a { display: inline-flex; gap: 6px; padding: 4px 0; border-bottom: 1px solid var(--line); transition: color .2s, border-color .2s; }
 .proj__links a span { transition: transform .3s var(--ease-out); }
 @media (hover: hover) and (pointer: fine) { .proj__links a:hover { color: var(--accent); border-color: var(--accent); } .proj__links a:hover span { transform: translateX(3px); } }
@@ -486,6 +487,7 @@ html:not(.js) .work__progress { display: none; }
 @keyframes pulse { 50% { opacity: .35; } }
 .cs__links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .cs__links .btn { margin-top: 0; }
+.cs__note { max-width: 56ch; margin-top: 18px; color: var(--muted); font-size: 14px; line-height: 1.55; }
 .btn--ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); }
 @media (hover: hover) and (pointer: fine) { .btn--ghost:hover { border-color: var(--accent); color: var(--accent); box-shadow: none; } }
 .cs__fan { position: relative; height: min(70svh, 640px); }

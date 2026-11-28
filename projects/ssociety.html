@@ -8,6 +8,13 @@
 <meta property="og:title" content="SSociety · Abedalrahman Saad">
 <meta property="og:description" content="SSociety: one Flutter app for a school class, with timetable, homework, chats, files and an AI study helper. Node.js API on my own server.">
 <meta property="og:url" content="https://abedalrahman.dev/projects/ssociety">
+<meta property="og:image" content="https://abedalrahman.dev/images/og/ssociety.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SSociety case study: the class timetable on a phone">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abedalrahman.dev/images/og/ssociety.png">
+<meta name="twitter:image:alt" content="SSociety case study: the class timetable on a phone">
 <meta name="theme-color" content="#07090a">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
 <link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
@@ -15,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css?v=3">
+<link rel="stylesheet" href="/css/site.css?v=4">
 </head>
 <body class="page">
 <canvas class="sky" aria-hidden="true"></canvas>
@@ -42,6 +49,7 @@
       <p class="cs__line" data-reveal>One app for a school class: timetable, homework, chats, files and an AI study helper, in English and Arabic.</p>
       <p class="cs__status" data-reveal>Live on the web, not yet used by a school. Android APK; iOS and Windows are planned.</p>
       <div class="cs__links" data-reveal><a class="btn" href="https://ssociety.abedalrahman.dev" target="_blank" rel="noopener">Open the web app <span aria-hidden="true">↗</span></a><a class="btn btn--ghost" href="/download#ssociety">Download for Android <span aria-hidden="true">↓</span></a></div>
+      <p class="cs__note" data-reveal>It’s the real app, not a demo build: you only get into a class with a join code or a sign-in code from the school, a class admin approves each join request (it waits as “Pending” until then), and teachers join by invite. So you can’t look around without being let in.</p>
     </div>
     <div class="cs__fan" aria-hidden="false"><img src="/images/apps/ssociety/02-chat-room-dark-360.webp" data-shot="ssociety/02-chat-room|ssociety/02-chat-room" data-w="360" width="360" height="800" alt="SSociety class chat"><img src="/images/apps/ssociety/01-timetable-dark-360.webp" data-shot="ssociety/01-timetable|ssociety/01-timetable" data-w="360" width="360" height="800" alt="SSociety timetable"><img src="/images/apps/ssociety/03-pilot-dark-360.webp" data-shot="ssociety/03-pilot|ssociety/03-pilot" data-w="360" width="360" height="800" alt="Pilot, the AI helper"></div>
   </header>
@@ -74,7 +82,7 @@
 </ul>
 <ul class="tags"><li>Flutter</li><li>Dart</li><li>GetX</li><li>Hive</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>Sequelize</li><li>Socket.io</li><li>Firebase</li><li>Gemini API</li><li>Docker</li></ul></div></section>
   <section class="cs__block wrap"><h2 data-reveal>Engineering <span>stories</span></h2><div class="stories"><article class="story" data-reveal><h3>Anonymous questions that stay anonymous everywhere</h3><p>A question sent anonymously reaches classmates in four ways: lists, live socket events, push notifications and Pilot’s replies. One leak would reveal who asked. <b>Every path that sends a message to people now goes through one function</b>, which hides the sender from classmates while moderators, teachers and managers still see it. API tests cover each path.</p></article><article class="story" data-reveal><h3>A leaked AI key and holes in the roles</h3><p>In October 2026 I found that the AI key was inside every APK (Google had disabled it as leaked), anyone could sign up as an admin, and some responses included password hashes. <b>I moved the AI behind the API with daily limits per student</b>, made roles server-only, and stripped secrets from every response.</p></article><article class="story" data-reveal><h3>From three hosted services to one small server</h3><p>The API, database and files were spread across three free hosting services, and automatic deploys didn’t run. <b>Now everything runs on one VPS I control:</b> the API in a locked-down container next to MySQL and S3-compatible storage, deployed automatically when <code>main</code> changes, with nightly encrypted backups.</p></article></div></section>
-  <section class="cs__block wrap"><h2 data-reveal>Where it <span>stands</span></h2><div class="stands" data-reveal><p>SSociety is built and running, but no school uses it yet: the data on it is demo data. The web app is live; the newest Android version still has to be published as an update, push notifications need testing on real phones, and iOS and Windows builds are planned.</p></div></section>
+  <section class="cs__block wrap"><h2 data-reveal>Where it <span>stands</span></h2><div class="stands" data-reveal><p>SSociety is built and running, but no school uses it yet: the data on it is demo data. It’s the real app, not a demo build, so you can’t look around without being let in: you need a join code or a sign-in code from the school, a class admin approves each join request, and teachers join by invite. The web app is live; the newest Android version still has to be published as an update, push notifications need testing on real phones, and iOS and Windows builds are planned.</p></div></section>
   <a class="cs__next wrap" href="/projects/onhand"><small>Next project</small><strong>Onhand <span aria-hidden="true">→</span></strong></a>
 </main>
 <footer class="foot wrap">
