@@ -328,12 +328,14 @@ dialog[open] { animation: pop .3s var(--ease-out); }
 .palette__list li small { color: var(--muted); font-family: var(--mono); font-size: 12px; }
 .palette__list li[aria-selected="true"] { background: rgb(var(--glow) / .12); color: var(--accent); }
 .palette__hint { padding: 12px 22px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; display: flex; gap: 6px; align-items: center; }
-.viewer { background: transparent; max-height: 96svh; }
-.viewer__img { height: min(80svh, 860px); width: auto; aspect-ratio: 9 / 20; border-radius: 22px; margin: 0 auto; box-shadow: 0 30px 90px rgb(var(--shadow) / .7); }
-.viewer__bar { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 14px; }
-.viewer__bar button { width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg-2); }
-.viewer__bar form { margin: 0; }
-.viewer__caption { font-size: 14px; color: var(--muted); min-width: 220px; text-align: center; }
+/* Image viewer. Sizes come from the viewport (not the dialog), so the picture keeps its shape on any screen. */
+.viewer { --vw-room: calc(100vw - 24px); background: transparent; max-width: var(--vw-room); max-height: 96svh; }
+.viewer__img { height: min(78svh, 860px, calc(var(--vw-room) * 20 / 9)); width: auto; aspect-ratio: 9 / 20; border-radius: 22px; margin: 0 auto; box-shadow: 0 30px 90px rgb(var(--shadow) / .7); }
+.viewer__bar { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 14px auto 0; width: min(var(--vw-room), 460px); }
+.viewer__bar button { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--bg-2); color: var(--ink); font-size: 16px; line-height: 1; }
+.viewer__bar form { margin: 0; flex: none; }
+.viewer__caption { flex: 1 1 auto; min-width: 0; margin: 0; font-size: 14px; line-height: 1.35; color: var(--muted); text-align: center; overflow-wrap: anywhere; }
+@media (max-width: 480px) { .viewer__bar { gap: 8px; } .viewer__caption { font-size: 12.5px; } }
 .toast { position: fixed; z-index: 120; left: 50%; bottom: 30px; transform: translate(-50%, 30px); opacity: 0; padding: 12px 20px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: 14px; pointer-events: none; transition: transform .4s var(--ease-out), opacity .3s; }
 .toast.is-on { transform: translate(-50%, 0); opacity: 1; }
 
@@ -468,7 +470,7 @@ html:not(.js) .work__progress { display: none; }
 /* Screens: computer shots take three columns */
 .screens__grid li.is-wide { grid-column: span 3; }
 .screens__grid li.is-wide img { aspect-ratio: 16 / 10; }
-.viewer--wide .viewer__img { width: min(92vw, 1280px); height: auto; aspect-ratio: 16 / 10; border-radius: 14px; }
+.viewer--wide .viewer__img { width: min(var(--vw-room), 1280px, calc(78svh * 1.6)); height: auto; aspect-ratio: 16 / 10; border-radius: 14px; }
 .viewer__img { background: var(--bg-2); }
 
 .contact__lead { margin-top: 28px; max-width: 40ch; font-size: clamp(18px, 1.6vw, 24px); color: var(--muted); }
