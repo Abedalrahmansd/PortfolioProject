@@ -223,8 +223,10 @@
     if (!reduce) {
       document.fonts.ready.then(() => {
         $$('[data-split]').forEach((el) => {
-          const s = SplitText.create(el, { type: 'chars, words', mask: 'chars' });
-          G.from(s.chars, { yPercent: 110, duration: 1, stagger: 0.02, ease: 'expo.out', delay: 0.1 });
+          // Arabic letters join, so split those titles by word, never by letter.
+          const rtl = el.closest('[dir="rtl"]');
+          const s = SplitText.create(el, rtl ? { type: 'words', mask: 'words' } : { type: 'chars, words', mask: 'chars' });
+          G.from(rtl ? s.words : s.chars, { yPercent: 110, duration: 1, stagger: rtl ? 0.06 : 0.02, ease: 'expo.out', delay: 0.1 });
         });
         $$('[data-reveal]').forEach((el) => G.from(el, { y: 40, autoAlpha: 0, duration: 1, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } }));
         $$('[data-stagger]').forEach((el) => G.from(el.children, { y: 40, autoAlpha: 0, duration: 0.9, stagger: 0.08, ease: 'expo.out', scrollTrigger: { trigger: el, start: 'top 85%', once: true } }));
