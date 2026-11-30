@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/css/site.css?v=8">
+<link rel="stylesheet" href="/css/site.css?v=9">
 </head>
 <body class="page">
 <canvas class="sky" aria-hidden="true"></canvas>
@@ -42,10 +42,13 @@
   </nav>
 </header>
 
-<main class="wrap">
-  <article class="prose">
+<!-- Arabic post: add " post--rtl" to <main>'s class and lang="ar" dir="rtl" to <article>. -->
+<main class="wrap post">
+  <div class="post__meta">
     <a class="back" href="/writing"><span aria-hidden="true">←</span> All notes</a>
-    <p class="kicker" style="margin-top:34px"><time datetime="2026-12-01">1 Dec 2026</time></p>
+    <p class="kicker"><time datetime="2026-12-01">1 Dec 2026</time></p>
+  </div>
+  <article class="prose">
     <h1 class="cs__title" data-split style="font-size:clamp(40px,6vw,88px)">Post title</h1>
     <p>First paragraph.</p>
     <h2>A heading</h2>
