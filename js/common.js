@@ -1,5 +1,7 @@
 // Shared by every page: theme switch, background, cursor, copy, command menu, small motions.
 (() => {
+  // Offline support: saves pages as you visit them and shows /offline.html when there's no connection.
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) addEventListener('load', () => navigator.serviceWorker.register('/sw.js').catch(() => {}));
   const $ = (s, el = document) => el.querySelector(s);
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const html = document.documentElement;

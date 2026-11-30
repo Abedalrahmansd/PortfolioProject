@@ -7,5 +7,5 @@ FROM caddy:2-alpine
 RUN apk add --no-cache libcap && setcap -r /usr/bin/caddy && apk del libcap
 COPY . /srv
 RUN rm -f /srv/Dockerfile /srv/.dockerignore \
- && printf ':8080 {\n\troot * /srv\n\t@trail path_regexp trail ^(/.+)/$\n\tredir @trail {re.trail.1}{?query} 308\n\ttry_files {path} {path}.html {path}/ /index.html\n\tfile_server\n}\n' > /etc/caddy/Caddyfile
+ && printf ':8080 {\n\troot * /srv\n\theader /sw.js Cache-Control "no-cache"\n\t@trail path_regexp trail ^(/.+)/$\n\tredir @trail {re.trail.1}{?query} 308\n\ttry_files {path} {path}.html {path}/\n\tfile_server\n\thandle_errors 404 {\n\t\trewrite * /404.html\n\t\tfile_server\n\t}\n}\n' > /etc/caddy/Caddyfile
 EXPOSE 8080

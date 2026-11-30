@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page not found · Abedalrahman Saad</title>
+<meta name="description" content="This page doesn’t exist on abedalrahman.dev.">
+<meta name="theme-color" content="#07090a">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=10">
+</head>
+<body class="page">
+<canvas class="sky" aria-hidden="true"></canvas>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<header class="nav">
+  <a class="nav__mark" href="/" aria-label="Abedalrahman Saad, home">AS</a>
+  <span></span>
+  <nav class="nav__links" aria-label="Main">
+    <a href="/#work"><span class="roll"><span>Work</span><span aria-hidden="true">Work</span></span></a>
+    <a href="/download"><span class="roll"><span>Apps</span><span aria-hidden="true">Apps</span></span></a>
+    <a href="/writing"><span class="roll"><span>Writing</span><span aria-hidden="true">Writing</span></span></a>
+    <a href="/#contact"><span class="roll"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
+    <button class="theme" type="button" data-theme-toggle aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="theme-m"><rect width="24" height="24" fill="#fff"/><circle class="theme__bite" cx="17" cy="7" r="7" fill="#000"/></mask><circle class="theme__core" cx="12" cy="12" r="6" mask="url(#theme-m)"/><g class="theme__rays"><path d="M12 1.5v2.2M12 20.3v2.2M22.5 12h-2.2M3.7 12H1.5M19.4 4.6l-1.6 1.6M6.2 17.8l-1.6 1.6M19.4 19.4l-1.6-1.6M6.2 6.2 4.6 4.6"/></g></svg></button>
+    <button class="nav__k" type="button" data-palette aria-label="Open the command menu"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  </nav>
+</header>
+
+<main class="wrap nf">
+  <header class="dl__head">
+    <p class="kicker">Error 404</p>
+    <h1 class="cs__title" data-split>Page not found</h1>
+    <p data-reveal>Nothing lives at <code class="nf__path">this address</code>. It may be mistyped, or the page has moved.</p>
+  </header>
+  <nav class="nf__links" aria-label="Where to go" data-reveal>
+    <a class="btn" href="/">Back home <span aria-hidden="true">→</span></a>
+    <a class="btn btn--ghost" href="/#work">See my work</a>
+    <a class="btn btn--ghost" href="/writing">Read the notes</a>
+    <a class="btn btn--ghost" href="/download">Download the apps</a>
+  </nav>
+  <p class="nf__hint" data-reveal>Or press <kbd>Ctrl</kbd> <kbd>K</kbd> to jump anywhere on the site.</p>
+</main>
+<script>(function(){var c=document.querySelector('.nf__path');if(c)c.textContent=decodeURIComponent(location.pathname)})()</script>
+<div style="height:14vh"></div>
+<footer class="foot wrap">
+  <p>Designed and built by <b>Abedalrahman Saad</b> · <a href="/#contact">hello@abedalrahman.dev</a></p>
+  <p>Self-hosted on my own server · © <span data-year>2026</span></p>
+</footer>
+
+<dialog class="palette" id="palette" aria-label="Command menu">
+  <input class="palette__input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-label="Command">
+  <ul class="palette__list" role="listbox"></ul>
+  <p class="palette__hint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</p>
+</dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="/js/common.js?v=6"></script>
+</body>
+</html>
