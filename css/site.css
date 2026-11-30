@@ -355,6 +355,7 @@ dialog[open] { animation: pop .3s var(--ease-out); }
   .nav__links { gap: 16px; font-size: 12px; }
   .nav__k { display: none; }
   .rail { display: none; }
+  @media (max-width: 400px) { .nav__links { gap: 10px; font-size: 11px; letter-spacing: 0.02em; } }
   .hero { grid-template-columns: 1fr; align-content: space-between; padding: 92px 20px 80px; }
   .hero__name { font-size: min(10.2vw, 84px); }
   .hero__right { justify-self: start; text-align: left; }
