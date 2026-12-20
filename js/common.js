@@ -192,6 +192,7 @@
       ['SSociety case study', 'Page', page('/projects/ssociety')], ['Onhand case study', 'Page', page('/projects/onhand')],
       ['NotesApp case study', 'Page', page('/projects/notes')], ['Sharara case study', 'Page', page('/projects/sharara')],
       ['Download the apps', 'Page', page('/download')], ['Writing', 'Page', page('/writing')],
+      ['MegaCraft server guide', 'Page', page('/minecraft/megacraft')],
       ['Switch light / dark', 'Action', () => site.toggleTheme()],
       ['Copy my email', 'Action', () => site.copy(EMAIL)],
       ['Download my CV', 'Action', () => { const a = document.createElement('a'); a.href = '/files/Abedalrahman_CV.pdf'; a.download = ''; a.click(); }],

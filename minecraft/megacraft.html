@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل خادم MegaCraft · Abedalrahman Saad</title>
+<meta name="description" content="دليل خادم ماينكرافت MegaCraft: طريقة الدخول من Java وBedrock، ونظام سرقة القلوب، والأوامر المتاحة لجميع اللاعبين.">
+<meta property="og:title" content="دليل خادم MegaCraft">
+<meta property="og:description" content="دليل خادم ماينكرافت MegaCraft: طريقة الدخول من Java وBedrock، ونظام سرقة القلوب، والأوامر المتاحة لجميع اللاعبين.">
+<meta property="og:url" content="https://abedalrahman.dev/minecraft/megacraft">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://abedalrahman.dev/images/og/home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Abedalrahman Saad, Flutter Developer, with an SSociety screen on a phone">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abedalrahman.dev/images/og/home.png">
+<meta name="twitter:image:alt" content="Abedalrahman Saad, Flutter Developer, with an SSociety screen on a phone">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=11">
+</head>
+<body class="page">
+<canvas class="sky" aria-hidden="true"></canvas>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<header class="nav">
+  <a class="nav__mark" href="/" aria-label="Abedalrahman Saad, home">AS</a>
+  <span></span>
+  <nav class="nav__links" aria-label="Main">
+    <a href="/#work"><span class="roll"><span>Work</span><span aria-hidden="true">Work</span></span></a>
+    <a href="/download"><span class="roll"><span>Apps</span><span aria-hidden="true">Apps</span></span></a>
+    <a href="/writing"><span class="roll"><span>Writing</span><span aria-hidden="true">Writing</span></span></a>
+    <a href="/#contact"><span class="roll"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
+    <button class="theme" type="button" data-theme-toggle aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="theme-m"><rect width="24" height="24" fill="#fff"/><circle class="theme__bite" cx="17" cy="7" r="7" fill="#000"/></mask><circle class="theme__core" cx="12" cy="12" r="6" mask="url(#theme-m)"/><g class="theme__rays"><path d="M12 1.5v2.2M12 20.3v2.2M22.5 12h-2.2M3.7 12H1.5M19.4 4.6l-1.6 1.6M6.2 17.8l-1.6 1.6M19.4 19.4l-1.6-1.6M6.2 6.2 4.6 4.6"/></g></svg></button>
+    <button class="nav__k" type="button" data-palette aria-label="Open the command menu"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  </nav>
+</header>
+
+<main class="wrap post post--rtl mc">
+  <div class="post__meta">
+    <a class="back" href="/"><span aria-hidden="true">←</span> Home</a>
+    <p class="kicker">Minecraft server · Java &amp; Bedrock</p>
+  </div>
+  <article class="prose" lang="ar" dir="rtl">
+    <h1 class="cs__title" data-split style="font-size:clamp(38px,5.5vw,80px)">دليل خادم MegaCraft</h1>
+    <p class="lede">خادم بقاء (Survival) خاص قائم على نظام سرقة القلوب (Lifesteal)، يلعب فيه مستخدمو نسختي Java وBedrock معًا. نرجو قراءة هذا الدليل قبل الدخول الأول.</p>
+
+    <div class="mc-join" data-reveal>
+      <section class="mc-join__card">
+        <h3>Java <small>الحاسوب</small></h3>
+        <p class="mc-join__label">عنوان الخادم</p>
+        <div class="mc-join__addr"><code dir="ltr">psychic-sympathetic.tun.ply.gg</code><button type="button" data-copy-addr="psychic-sympathetic.tun.ply.gg">نسخ</button></div>
+        <p class="mc-join__meta">الإصدار 26.3 أو أحدث</p>
+      </section>
+      <section class="mc-join__card">
+        <h3>Bedrock <small>الهاتف والحاسوب</small></h3>
+        <p class="mc-join__label">عنوان الخادم</p>
+        <div class="mc-join__addr"><code dir="ltr">psychic-pleasing.tun.ply.gg</code><button type="button" data-copy-addr="psychic-pleasing.tun.ply.gg">نسخ</button></div>
+        <p class="mc-join__meta">المنفذ <code dir="ltr">19132</code> · آخر إصدار من اللعبة</p>
+      </section>
+    </div>
+
+    <p class="note"><b>الخادم خاص.</b> لا يُسمح بالدخول إلا لمن أُضيف إلى قائمة المسموح لهم، فيُرجى إرسال اسمك إلى الإدارة أولًا: اسم حساب Java كما يظهر في المشغّل، أو اسم حساب Xbox (Gamertag) لمستخدمي Bedrock.</p>
+
+    <nav class="mc-toc" aria-label="محتويات الدليل">
+      <a href="#login">التسجيل</a><a href="#lifesteal">القلوب</a><a href="#teleport">التنقل</a><a href="#teams">الفرق</a><a href="#shops">المتاجر</a><a href="#graves">القبور</a><a href="#features">المزايا</a><a href="#commands">أوامر عامة</a><a href="#skins">المظهر</a>
+    </nav>
+
+    <h2>قبل أن تبدأ</h2>
+    <ul>
+      <li><b>حزمة الموارد (Java):</b> عند الدخول تظهر رسالة تعرض حزمة موارد الخادم، فاختر <b>Yes</b>. تُظهر الحزمة القلوب وعناصر الخادم بشكلها الصحيح، وتحيط الخامات بحدود ملوّنة تسهّل العثور عليها.</li>
+      <li><b>الأوامر:</b> تُكتب في نافذة المحادثة. الكلمات المائلة داخل الأمر تُستبدل بما يناسبك، فمثلًا <code dir="ltr">/home set <i>الاسم</i></code> تصبح <code dir="ltr">/home set base</code>.</li>
+    </ul>
+
+    <h2 id="login">التسجيل وتسجيل الدخول</h2>
+    <p>أصحاب الحسابات الرسمية (Java الأصلية أو Xbox) يدخلون تلقائيًا دون أي خطوة إضافية. أما أصحاب الحسابات غير الرسمية فيُنشئون كلمة مرور في أول دخول، ثم يسجّلون الدخول بها في كل مرة.</p>
+    <dl class="cmds">
+      <div><dt><code dir="ltr">/register <i>كلمة_المرور</i> <i>كلمة_المرور</i></code></dt><dd>إنشاء كلمة المرور في أول دخول (تُكتب مرتين).</dd></div>
+      <div><dt><code dir="ltr">/login <i>كلمة_المرور</i></code></dt><dd>تسجيل الدخول في كل مرة بعد ذلك.</dd></div>
+    </dl>
+    <p class="note">يُرجى عدم مشاركة كلمة المرور مع أي أحد، وعدم استخدام كلمة مرور تستعملها في مكان آخر.</p>
+
+    <h2 id="lifesteal">نظام سرقة القلوب</h2>
+    <ul>
+      <li>يبدأ كل لاعب بعشرة قلوب، والحد الأقصى <b>عشرون قلبًا</b>.</li>
+      <li>إذا قتلك لاعب آخر <b>خسرت قلبًا واحدًا وكسبه هو</b>.</li>
+      <li>الموت لأي سبب آخر (السقوط، الوحوش، الحمم) لا يُفقدك أي قلب.</li>
+      <li>إذا متّ وأنت تملك قلبًا واحدًا فقط، تُستبعد من الخادم حتى يُعيدك أحد اللاعبين أو الإدارة.</li>
+      <li>الخروج من اللعبة أثناء القتال لا يحميك، إذ يحتسب الخادم ذلك.</li>
+    </ul>
+    <h3>صناعة القلوب</h3>
+    <ol class="mc-steps">
+      <li>اكسر <b>خام القلب</b> (Heart Ore) الموجود تحت الأرض لتحصل على <b>غبار القلب</b> (Heart Dust).</li>
+      <li>ضع تسعة من غبار القلب في طاولة الصناعة لتحصل على <b>بلورة قلب</b> (Heart Crystal).</li>
+      <li>ضع أربع بلورات قلب (أعلى، يمين، يسار، أسفل) وفي الوسط <b>طوطم الخلود</b> (Totem of Undying) لتحصل على <b>قلب</b> (Heart).</li>
+      <li>انقر بالزر الأيمن على القلب لإضافته إلى قلوبك.</li>
+    </ol>
+    <dl class="cmds">
+      <div><dt><code dir="ltr">/withdraw <i>العدد</i></code></dt><dd>تحويل عدد من قلوبك إلى عناصر يمكن حفظها أو مبادلتها.</dd></div>
+      <div><dt><code dir="ltr">/gift <i>اسم_اللاعب</i> <i>العدد</i></code></dt><dd>إهداء قلوب من قلوبك إلى لاعب آخر.</dd></div>
+    </dl>
+
+    <h2 id="teleport">التنقل والانتقال الفوري</h2>
+    <p>تبدأ جميع أوامر الانتقال بعدّ تنازلي مدته ثلاث ثوانٍ، ويُلغى الانتقال إذا تحركت أو تعرضت لضرر، وبين كل انتقال وآخر خمس ثوانٍ.</p>
+    <h3>المنازل (حتى خمسة منازل لكل لاعب)</h3>
+    <dl class="cmds">
+      <div><dt><code dir="ltr">/home set <i>الاسم</i></code></dt><dd>حفظ موقعك الحالي منزلًا باسم تختاره.</dd></div>
+      <div><dt><code dir="ltr">/home <i>الاسم</i></code></dt><dd>الانتقال إلى المنزل.</dd></div>
+      <div><dt><code dir="ltr">/home delete <i>الاسم</i></code></dt><dd>حذف المنزل.</dd></div>
+      <div><dt><code dir="ltr">/home list</code></dt><dd>عرض قائمة منازلك.</dd></div>
+    </dl>
+    <h3>الانتقال إلى اللاعبين</h3>
+    <dl class="cmds">
+      <div><dt><code dir="ltr">/tpa <i>اسم_اللاعب</i></code></dt><dd>طلب الانتقال إلى لاعب.</dd></div>
+      <div><dt><code dir="ltr">/tpahere <i>اسم_اللاعب</i></code></dt><dd>طلب نقل لاعب إليك.</dd></div>
+      <div><dt><code dir="ltr">/tpaccept</code></dt><dd>قبول طلب الانتقال.</dd></div>
+      <div><dt><code dir="ltr">/tpdeny</code></dt><dd>رفض طلب الانتقال.</dd></div>
+    </dl>
+    <h3>أوامر أخرى</h3>
+    <dl class="cmds">
+      <div><dt><code dir="ltr">/back</code></dt><dd>العودة إلى آخر موقع كنت فيه قبل الانتقال.</dd></div>
+      <div><dt><code dir="ltr">/spawn</code></dt><dd>الانتقال إلى نقطة البداية.</dd></div>
+      <div><dt><code dir="ltr">/warp <i>الاسم</i></code></dt><dd>الانتقال إلى نقطة عامة تضعها الإدارة.</dd></div>
+    </dl>
+
+    <h2 id="teams">الفرق</h2>
+    <dl class="cmds">
+      <div><dt><code dir="ltr">/allied create <i>الاسم</i> <i>الرمز</i></code></dt><dd>إنشاء فريق جديد، ويصبح منشئه قائدًا له.</dd></div>
+      <div><dt><code dir="ltr">/allied invite <i>اسم_اللاعب</i></code></dt><dd>دعوة لاعب إلى الفريق.</dd></div>
+      <div><dt><code dir="ltr">/allied invAccept <i>اسم_الفريق</i></code></dt><dd>قبول دعوة للانضمام.</dd></div>
+      <div><dt><code dir="ltr">/allied join <i>اسم_الفريق</i></code></dt><dd>طلب الانضمام إلى فريق.</dd></div>
+      <div><dt><code dir="ltr">/allied info</code></dt><dd>عرض معلومات فريقك وأعضائه.</dd></div>
+      <div><dt><code dir="ltr">/allied tm</code></dt><dd>تشغيل محادثة الفريق الخاصة أو إيقافها.</dd></div>
+      <div><dt><code dir="ltr">/allied mark <i>الاسم</i></code></dt><dd>حفظ موقعك الحالي علامةً يراها أعضاء فريقك.</dd></div>
+      <div><dt><code dir="ltr">/allied marks</code></dt><dd>عرض علامات الفريق ومواقعها.</dd></div>
+      <div><dt><code dir="ltr">/allied settings</code></dt><dd>إعدادات الفريق (للقائد)، ومنها تفعيل الضرر بين أعضاء الفريق.</dd></div>
+      <div><dt><code dir="ltr">/allied leave</code></dt><dd>مغادرة الفريق.</dd></div>
+    </dl>
+
+    <h2 id="shops">المتاجر والتجارة</h2>
+    <p>يمكن لكل لاعب إنشاء متجره الخاص، ويكون الدفع بالعناصر (مثل الألماس أو الحديد).</p>
+    <ol class="mc-steps">
+      <li>اصنع <b>كتلة متجر</b> (Trade Shop) من أربعة ألواح خشبية وصوفة واحدة وسبيكة حديد واحدة (تجدها في كتاب الوصفات).</li>
+      <li>ضعها فوق صندوق أو بجانبه، فالصندوق هو مخزن البضاعة.</li>
+      <li>ستظهر نافذة الإعدادات، فاختر العنصر المعروض للبيع وسعره.</li>
+      <li>ضع البضاعة في الصندوق، وبذلك يصبح المتجر جاهزًا.</li>
+    </ol>
+    <p>للشراء: انقر على المتجر، وادفع الثمن، وخذ العنصر. الضغط مع Shift ينقله مباشرة إلى حقيبتك.</p>
+
+    <h2 id="graves">القبور واسترجاع الأغراض</h2>
+    <p>عند موتك تُحفظ جميع أغراضك في قبر في مكان الموت، ولا يختفي القبر أبدًا.</p>
+    <ul>
+      <li>تحصل عند العودة إلى الحياة على <b>بوصلة تشير إلى قبرك</b>.</li>
+      <li>انقر على القبر لفتحه واستعادة أغراضك.</li>
+      <li>يُحمى القبر من بقية اللاعبين مدة خمس عشرة دقيقة بعد الموت.</li>
+    </ul>
+    <dl class="cmds">
+      <div><dt><code dir="ltr">/graves</code></dt><dd>عرض قائمة قبورك ومواقعها.</dd></div>
+    </dl>
+
+    <h2 id="features">مزايا تسهّل اللعب</h2>
+    <ul>
+      <li><b>تعدين العروق:</b> اكسر كتلة واحدة من الخام بالأداة المناسبة فيُكسر العرق المتصل بأكمله. الأمر <code dir="ltr">/veinminer toggle</code> يشغّل الميزة أو يوقفها لك وحدك.</li>
+      <li><b>قطع الأشجار:</b> اكسر جذع الشجرة وأنت منحنٍ (Shift) فتسقط الشجرة كاملة، والكسر العادي يبقى كالمعتاد.</li>
+      <li><b>الحصاد السريع:</b> انقر بالزر الأيمن على المحصول الناضج لحصاده وإعادة زراعته تلقائيًا.</li>
+      <li><b>الإضاءة المتحركة:</b> حمل المشعل أو الفانوس أو حجر التوهج في يدك يضيء ما حولك.</li>
+      <li><b>النوم:</b> يكفي أن ينام لاعب واحد لتجاوز الليل.</li>
+      <li><b>قائمة اللاعبين (Tab):</b> تعرض صحة كل لاعب، ولوحة «Top Killers» تعرض أكثر اللاعبين قتلًا.</li>
+    </ul>
+
+    <h2 id="commands">أوامر عامة</h2>
+    <dl class="cmds">
+      <div><dt><code dir="ltr">/workbench</code></dt><dd>فتح طاولة صناعة من أي مكان.</dd></div>
+      <div><dt><code dir="ltr">/stonecutter</code></dt><dd>فتح قاطع الحجارة.</dd></div>
+      <div><dt><code dir="ltr">/grindstone</code></dt><dd>فتح حجر الشحذ.</dd></div>
+      <div><dt><code dir="ltr">/enderchest</code></dt><dd>فتح صندوق الإندر الخاص بك.</dd></div>
+      <div><dt><code dir="ltr">/wastebin</code></dt><dd>سلة مهملات تحذف ما تضعه فيها نهائيًا عند إغلاقها، فاستخدمها بحذر.</dd></div>
+      <div><dt><code dir="ltr">/afk</code></dt><dd>إعلام اللاعبين بأنك بعيد عن اللعبة.</dd></div>
+      <div><dt><code dir="ltr">/rules</code></dt><dd>عرض قوانين الخادم.</dd></div>
+      <div><dt><code dir="ltr">/gametime</code></dt><dd>عرض الوقت داخل اللعبة.</dd></div>
+    </dl>
+
+    <h2 id="skins">المظهر (Skins)</h2>
+    <dl class="cmds">
+      <div><dt><code dir="ltr">/skin set mojang <i>اسم_لاعب</i></code></dt><dd>استخدام مظهر أي حساب Java رسمي.</dd></div>
+      <div><dt><code dir="ltr">/skin set web classic "<i>رابط_الصورة</i>"</code></dt><dd>استخدام مظهر من رابط صورة (classic للنموذج العادي، slim للنموذج النحيف).</dd></div>
+      <div><dt><code dir="ltr">/skin reset</code></dt><dd>العودة إلى مظهرك الأصلي.</dd></div>
+    </dl>
+    <p class="note">لمستخدمي Bedrock: يُفضَّل استخدام مظهر كلاسيكي (Classic Skin) من غرفة الملابس، لأن مظاهر صانع الشخصيات قد لا تظهر كاملة للاعبي Java.</p>
+
+    <h2>المساعدة</h2>
+    <p>للاستفسار أو طلب الإضافة إلى الخادم يُرجى التواصل مع إدارة الخادم. نتمنى لكم وقتًا ممتعًا في MegaCraft.</p>
+  </article>
+</main>
+
+<div style="height:14vh"></div>
+<footer class="foot wrap">
+  <p>Designed and built by <b>Abedalrahman Saad</b> · <a href="/#contact">hello@abedalrahman.dev</a></p>
+  <p>Self-hosted on my own server · © <span data-year>2026</span></p>
+</footer>
+
+<dialog class="palette" id="palette" aria-label="Command menu">
+  <input class="palette__input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-label="Command">
+  <ul class="palette__list" role="listbox"></ul>
+  <p class="palette__hint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</p>
+</dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="/js/common.js?v=7"></script>
+<script src="/js/mc.js?v=1"></script>
+</body>
+</html>

@@ -615,6 +615,35 @@ html:not(.js) .work__progress { display: none; }
 .prose[lang="ar"] td { line-height: 1.8; }
 .prose[lang="ar"] h1, .prose[lang="ar"] h2 { letter-spacing: 0; line-height: 1.35; }
 
+/* MegaCraft guide: the two server addresses, a jump bar, and command rows. */
+.mc .prose code { direction: ltr; unicode-bidi: isolate; }
+.mc .prose p code, .mc .prose li code { white-space: nowrap; }
+.mc-join { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 34px; }
+.mc-join__card { padding: 22px 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg-2); }
+.mc-join__card h3 { margin: 0; font-size: 22px; }
+.mc-join__card h3 small { font-size: 14px; font-weight: 400; color: var(--muted); margin-inline-start: 6px; }
+.prose .mc-join__label { margin-top: 14px; font-size: 13px; color: var(--muted); }
+.mc-join__addr { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 6px; }
+.prose .mc-join__addr code { flex: 1 1 100%; min-width: 0; white-space: nowrap; overflow-x: auto; padding: 10px 12px; font-size: 14px; color: var(--ink); text-align: left; }
+.mc-join__addr button { flex: none; padding: 10px 16px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; border: 0; transition: transform .15s var(--ease-out); }
+.mc-join__addr button:active { transform: scale(.95); }
+.prose .mc-join__meta { margin-top: 10px; font-size: 14px; color: var(--muted); }
+.prose .mc-join__card > * + * { margin-top: 0; }
+.mc-toc { display: flex; flex-wrap: wrap; gap: 8px; }
+.mc-toc a { padding: 8px 14px; border: 1px solid var(--line); border-radius: 99px; font-size: 15px; color: var(--muted); transition: color .2s, border-color .2s; }
+.mc-toc a:hover { color: var(--accent); border-color: var(--accent); }
+.mc .prose h2[id] { scroll-margin-top: 100px; }
+.prose .cmds { display: grid; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; margin-top: 1.1em; }
+.cmds > div { display: grid; grid-template-columns: minmax(200px, 0.9fr) 1.1fr; gap: 6px 24px; padding: 14px 18px; align-items: baseline; }
+.cmds > div + div { border-top: 1px solid var(--line); }
+.cmds dt { text-align: right; }
+.prose .cmds dt code { background: none; padding: 0; color: var(--accent); font-size: 15px; }
+.cmds dt code i { font-style: normal; color: var(--ink); opacity: .75; font-family: "IBM Plex Sans Arabic", system-ui, sans-serif; }
+.cmds dd { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.8; }
+.prose .mc-steps { list-style: none; padding: 0; counter-reset: s; gap: 14px; }
+.prose .mc-steps li { position: relative; padding-inline-start: 46px; }
+.prose .mc-steps li::before { counter-increment: s; content: counter(s); position: absolute; inset-inline-start: 0; top: 2px; width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid var(--accent); border-radius: 50%; color: var(--accent); font: 500 13px var(--mono); }
+
 /* ── New parts on tablets and phones ── */
 @media (max-width: 1100px) {
   .build__steps { grid-template-columns: repeat(2, 1fr); row-gap: 48px; }
@@ -654,6 +683,8 @@ html:not(.js) .work__progress { display: none; }
   .app details { grid-column: 1 / -1; }
   .howto { grid-template-columns: 1fr; }
   .posts a { grid-template-columns: 1fr; gap: 6px; }
+  .mc-join { grid-template-columns: 1fr; }
+  .cmds > div { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   .work__pin { height: auto; overflow-x: auto; }
