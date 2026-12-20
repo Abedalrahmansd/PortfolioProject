@@ -617,6 +617,7 @@ html:not(.js) .work__progress { display: none; }
 
 /* MegaCraft guide: the two server addresses, a jump bar, and command rows. */
 .mc .prose code { direction: ltr; unicode-bidi: isolate; }
+.mc .prose code i { unicode-bidi: isolate; }
 .mc .prose p code, .mc .prose li code { white-space: nowrap; }
 .mc-join { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin-top: 34px; }
 .mc-join__card { padding: 22px 24px; border: 1px solid var(--line); border-radius: 18px; background: var(--bg-2); }
@@ -638,7 +639,7 @@ html:not(.js) .work__progress { display: none; }
 .cmds > div + div { border-top: 1px solid var(--line); }
 .cmds dt { text-align: right; }
 .prose .cmds dt code { background: none; padding: 0; color: var(--accent); font-size: 15px; }
-.cmds dt code i { font-style: normal; color: var(--ink); opacity: .75; font-family: "IBM Plex Sans Arabic", system-ui, sans-serif; }
+.cmds dt code i { unicode-bidi: isolate; font-style: normal; color: var(--ink); opacity: .75; font-family: "IBM Plex Sans Arabic", system-ui, sans-serif; }
 .cmds dd { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.8; }
 .prose .mc-steps { list-style: none; padding: 0; counter-reset: s; gap: 14px; }
 .prose .mc-steps li { position: relative; padding-inline-start: 46px; }
