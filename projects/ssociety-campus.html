@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SSociety Campus · Abedalrahman Saad</title>
+<meta name="description" content="SSociety Campus: a Flutter app for university students, with a schedule builder, registration day, grades and course chats. Node.js API on my own server.">
+<meta property="og:title" content="SSociety Campus · Abedalrahman Saad">
+<meta property="og:description" content="SSociety Campus: a Flutter app for university students, with a schedule builder, registration day, grades and course chats. Node.js API on my own server.">
+<meta property="og:url" content="https://abedalrahman.dev/projects/ssociety-campus">
+<meta property="og:image" content="https://abedalrahman.dev/images/og/ssociety-campus.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SSociety Campus case study: a saved schedule on a phone">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abedalrahman.dev/images/og/ssociety-campus.png">
+<meta name="twitter:image:alt" content="SSociety Campus case study: a saved schedule on a phone">
+<meta name="theme-color" content="#07090a">
+<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/images/favicon/apple-touch-icon.png">
+<script>(function(){var t;try{t=localStorage.getItem('theme')}catch(e){}if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;document.documentElement.classList.add('js')})()</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css?v=12">
+</head>
+<body class="page">
+<canvas class="sky" aria-hidden="true"></canvas>
+<div class="glow glow--a" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div>
+<header class="nav">
+  <a class="nav__mark" href="/" aria-label="Abedalrahman Saad, home">AS</a>
+  <span></span>
+  <nav class="nav__links" aria-label="Main">
+    <a href="/#work"><span class="roll"><span>Work</span><span aria-hidden="true">Work</span></span></a>
+    <a href="/download"><span class="roll"><span>Apps</span><span aria-hidden="true">Apps</span></span></a>
+    <a href="/writing"><span class="roll"><span>Writing</span><span aria-hidden="true">Writing</span></span></a>
+    <a href="/#contact"><span class="roll"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
+    <button class="theme" type="button" data-theme-toggle aria-label="Switch to light mode"><svg viewBox="0 0 24 24" aria-hidden="true"><mask id="theme-m"><rect width="24" height="24" fill="#fff"/><circle class="theme__bite" cx="17" cy="7" r="7" fill="#000"/></mask><circle class="theme__core" cx="12" cy="12" r="6" mask="url(#theme-m)"/><g class="theme__rays"><path d="M12 1.5v2.2M12 20.3v2.2M22.5 12h-2.2M3.7 12H1.5M19.4 4.6l-1.6 1.6M6.2 17.8l-1.6 1.6M19.4 19.4l-1.6-1.6M6.2 6.2 4.6 4.6"/></g></svg></button>
+    <button class="nav__k" type="button" data-palette aria-label="Open the command menu"><kbd>Ctrl</kbd><kbd>K</kbd></button>
+  </nav>
+</header>
+
+<main>
+  <header class="cs__hero wrap">
+    <div>
+      <a class="back" href="/#work"><span aria-hidden="true">←</span> All work</a>
+      <p class="kicker">Case study · 02</p>
+      <h1 class="cs__title" data-split>SSociety Campus</h1>
+      <p class="cs__line" data-reveal>A companion app for university students: build a schedule without clashes, get through registration day, track grades and attendance, and study with classmates per course.</p>
+      <p class="cs__status" data-reveal>Live on the web, before real students. AUB first. Unofficial, not affiliated with AUB.</p>
+      <!-- The demo goes live once the owner deploys campus-demo (infra bac89b5); until then this link returns an error. -->
+      <div class="cs__links" data-reveal><a class="btn" href="https://campus-demo.abedalrahman.dev" target="_blank" rel="noopener">Try the demo <span aria-hidden="true">↗</span></a><a class="btn btn--ghost" href="https://campus.abedalrahman.dev" target="_blank" rel="noopener">Open the web app <span aria-hidden="true">↗</span></a></div>
+      <p class="cs__note" data-reveal>The demo is a fictional university: pick student or manager and look around, no sign-up. It resets every night. The web app is the real one, and signing up takes a university email.</p>
+    </div>
+    <div class="cs__fan" aria-hidden="false"><img src="/images/apps/ssociety-campus/02-grades-dark-360.webp" data-shot="ssociety-campus/02-grades" data-w="360" width="360" height="800" alt="Grades with the term GPA and a progress chart"><img src="/images/apps/ssociety-campus/01-plan-dark-360.webp" data-shot="ssociety-campus/01-plan" data-w="360" width="360" height="800" alt="A saved schedule on the week grid"><img src="/images/apps/ssociety-campus/03-chats-dark-360.webp" data-shot="ssociety-campus/03-chats" data-w="360" width="360" height="800" alt="Course chats and study groups"></div>
+  </header>
+  <div class="wrap"><dl class="cs__facts wrap-in" data-stagger><div><dt>672</dt><dd>Automated tests, all passing</dd></div><div><dt>69</dt><dd>Campus API endpoints</dd></div><div><dt>14</dt><dd>Features you can switch off, with their data</dd></div><div><dt>0</dt><dd>University pages fetched by the server</dd></div><div><dt>2</dt><dd>Languages, with right-to-left Arabic</dd></div></dl></div>
+  <section class="cs__block wrap"><h2 data-reveal>What it <span>does</span></h2><div class="cs__text" data-reveal><p>SSociety Campus is the college edition of <a href="/projects/ssociety">SSociety</a>. It takes the school app’s chats, notes and AI helper and builds what a university student needs around them: the term’s schedule, registration day, grades on the university’s own scale, and a place to study each course with classmates.</p>
+<ul>
+<li><b>Schedule builder:</b> pick courses and filters (no class before or after, days off, longest break) and see every schedule that fits, with clashes removed. Save plans, copy the CRNs, or add a plan to your calendar as an <code>.ics</code> file.</li>
+<li><b>Registration day:</b> a kit with backup sections for each course and a launch mode that shows the next option when one is full, a countdown to your own registration time with reminders, and seat watches that tell you when a full section opens.</li>
+<li><b>Grades and attendance:</b> weights per course, “what do I need on the final”, letters and GPA on the university’s scale, a progress chart, past terms, absences against the limit, and deadlines.</li>
+<li><b>Syllabus import:</b> upload a syllabus and the app proposes the grade weights, letter cutoffs, exam dates and absence limit; you check each one before it’s saved.</li>
+<li><b>Courses together:</b> course and section chats, study groups, campus news, shared notes with Pilot (the AI helper) over them, and course reviews that never name instructors.</li>
+</ul>
+<p>Every feature has a switch. Turning one off hides it everywhere and asks whether to keep or delete its data. It works in English and formal Arabic, in light and dark.</p></div></section>
+  <div class="cs__shots" data-stagger><figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety-campus/01-plan-dark-720.webp" data-full-shot="ssociety-campus/01-plan" data-fw="720"><img src="/images/apps/ssociety-campus/01-plan-dark-360.webp" data-shot="ssociety-campus/01-plan" data-w="360" width="360" height="800" alt="A saved plan on the week grid, with Add to calendar" loading="lazy"></button><figcaption>A saved plan on the week grid, with Add to calendar</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety-campus/04-kit-dark-720.webp" data-full-shot="ssociety-campus/04-kit" data-fw="720"><img src="/images/apps/ssociety-campus/04-kit-dark-360.webp" data-shot="ssociety-campus/04-kit" data-w="360" width="360" height="800" alt="The registration-day kit: countdown, launch mode, backup sections" loading="lazy"></button><figcaption>The registration-day kit: countdown, launch mode, backup sections</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety-campus/05-seats-dark-720.webp" data-full-shot="ssociety-campus/05-seats" data-fw="720"><img src="/images/apps/ssociety-campus/05-seats-dark-360.webp" data-shot="ssociety-campus/05-seats" data-w="360" width="360" height="800" alt="Seat watches, with numbers from students’ phones" loading="lazy"></button><figcaption>Seat watches, with numbers from students’ phones</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety-campus/02-grades-dark-720.webp" data-full-shot="ssociety-campus/02-grades" data-fw="720"><img src="/images/apps/ssociety-campus/02-grades-dark-360.webp" data-shot="ssociety-campus/02-grades" data-w="360" width="360" height="800" alt="Term GPA, cumulative GPA and the progress chart" loading="lazy"></button><figcaption>Term GPA, cumulative GPA and the progress chart</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety-campus/03-chats-dark-720.webp" data-full-shot="ssociety-campus/03-chats" data-fw="720"><img src="/images/apps/ssociety-campus/03-chats-dark-360.webp" data-shot="ssociety-campus/03-chats" data-w="360" width="360" height="800" alt="Course chats, a study group and campus news" loading="lazy"></button><figcaption>Course chats, a study group and campus news</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety-campus/06-notes-dark-720.webp" data-full-shot="ssociety-campus/06-notes" data-fw="720"><img src="/images/apps/ssociety-campus/06-notes-dark-360.webp" data-shot="ssociety-campus/06-notes" data-w="360" width="360" height="800" alt="Shared notes for a course" loading="lazy"></button><figcaption>Shared notes for a course</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety-campus/07-reviews-dark-720.webp" data-full-shot="ssociety-campus/07-reviews" data-fw="720"><img src="/images/apps/ssociety-campus/07-reviews-dark-360.webp" data-shot="ssociety-campus/07-reviews" data-w="360" width="360" height="800" alt="Course reviews: about the course, never the instructor" loading="lazy"></button><figcaption>Course reviews: about the course, never the instructor</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety-campus/08-features-dark-720.webp" data-full-shot="ssociety-campus/08-features" data-fw="720"><img src="/images/apps/ssociety-campus/08-features-dark-360.webp" data-shot="ssociety-campus/08-features" data-w="360" width="360" height="800" alt="Feature switches: off hides a feature and stops its background work" loading="lazy"></button><figcaption>Feature switches: off hides a feature and stops its background work</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety-campus/09-plan-arabic-dark-720.webp" data-fw="720"><img src="/images/apps/ssociety-campus/09-plan-arabic-dark-360.webp" width="360" height="800" alt="The saved plan in Arabic, right to left" loading="lazy"></button><figcaption>The saved plan in Arabic, right to left</figcaption></figure>
+<figure class="shot"><button type="button" data-zoom data-full="/images/apps/ssociety-campus/10-grades-arabic-dark-720.webp" data-fw="720"><img src="/images/apps/ssociety-campus/10-grades-arabic-dark-360.webp" width="360" height="800" alt="Grades in Arabic" loading="lazy"></button><figcaption>Grades in Arabic</figcaption></figure></div>
+  <p class="cs__note wrap" data-reveal>Every screenshot is from the demo: a fictional university with invented courses, instructors and students.</p>
+  <section class="cs__block wrap"><h2 data-reveal>How it’s <span>built</span></h2><div class="cs__text" data-reveal><p>Both halves are forks of SSociety, so the chat, notifications, offline cache and AI helper came with them. The campus code sits in its own folders on top, and fixes can still be brought over from the school app.</p>
+<ul>
+<li><b>App:</b> Flutter and GetX, one codebase for the web and Android; Socket.io for chat, Firebase Cloud Messaging for pushes, a background job on Android for seat checks, and a hand-drawn progress chart.</li>
+<li><b>API:</b> Node.js with Express 5, Sequelize and MySQL 8.4; Joi validation; PDFs read in memory with <code>unpdf</code>.</li>
+<li><b>AI:</b> Google Gemini for Pilot over notes, called only from the server. The syllabus import uses no AI.</li>
+<li><b>Hosting:</b> Docker on my VPS behind Caddy and Cloudflare. The server deploys <code>main</code> on its own; the public demo is a separate service with an in-memory database, so a restart is its nightly reset.</li>
+<li><b>Tests:</b> 415 API tests and 257 app tests, including the schedule generator, the grade maths on the university’s scale, the syllabus parser on real syllabi and every demo lock.</li>
+</ul>
+<ul class="tags"><li>Flutter</li><li>Dart</li><li>GetX</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>Sequelize</li><li>Socket.io</li><li>Firebase</li><li>Gemini API</li><li>Docker</li></ul></div></section>
+  <section class="cs__block wrap"><h2 data-reveal>Engineering <span>stories</span></h2><div class="stories"><article class="story" data-reveal><h3>Seat numbers without touching the university’s servers</h3><p>AUB’s <code>robots.txt</code> asks every robot to stay out, so <b>the server never fetches a university page</b>. A manager saves the public section list in a browser and uploads it, and a parser reads the saved page. Seat numbers come from students’ own Android phones, which check their watched sections every 15 minutes on registration dates only, spaced out and backing off when the site pushes back. Readings are shared as numbers only, never who read them.</p></article><article class="story" data-reveal><h3>A syllabus import with no AI in it</h3><p>Syllabi hold names, emails and grading rules, and the answer has to be exact. <b>A rule-based parser on my server</b> reads the PDF in memory, proposes weights, letter cutoffs, dates and the absence limit, then wipes the file: nothing is stored or logged. Arabic PDFs come out of the reader in the wrong order, so their lines are rebuilt from the right. The student checks every part before anything is saved.</p></article><article class="story" data-reveal><h3>Reviews that can’t turn into gossip</h3><p>Reviews rate the course, not people. <b>The server refuses a review that holds an email, a phone number, a link, a title like “Dr.” or the name of one of the course’s instructors.</b> Averages only show from three reviews, classmates never see who wrote one, and three reports hide it until a manager restores or removes it.</p></article></div></section>
+  <section class="cs__block wrap"><h2 data-reveal>Where it <span>stands</span></h2><div class="stands" data-reveal><p>SSociety Campus is live on the web, but no students use it yet: the data on it is mock data. The newest work (an Android home-screen widget, a term wrap-up that turns the term into past-term grades, and the public demo) is built and tested but not deployed yet. The widget still has to be checked on a real phone, and the Android app is ready to sign but not published.</p></div></section>
+  <a class="cs__next wrap" href="/projects/onhand"><small>Next project</small><strong>Onhand <span aria-hidden="true">→</span></strong></a>
+</main>
+<footer class="foot wrap">
+  <p>Designed and built by <b>Abedalrahman Saad</b> · <a href="/#contact">hello@abedalrahman.dev</a></p>
+  <p>Self-hosted on my own server · © <span data-year>2026</span></p>
+</footer>
+
+<dialog class="palette" id="palette" aria-label="Command menu">
+  <input class="palette__input" type="text" placeholder="Type a command or search…" autocomplete="off" spellcheck="false" aria-label="Command">
+  <ul class="palette__list" role="listbox"></ul>
+  <p class="palette__hint"><kbd>↑</kbd><kbd>↓</kbd> move · <kbd>Enter</kbd> open · <kbd>Esc</kbd> close</p>
+</dialog>
+<dialog class="viewer" id="viewer" aria-label="Screen viewer">
+  <img class="viewer__img" alt="">
+  <div class="viewer__bar">
+    <button type="button" data-step="-1" aria-label="Previous screen">←</button>
+    <p class="viewer__caption"></p>
+    <button type="button" data-step="1" aria-label="Next screen">→</button>
+    <form method="dialog"><button aria-label="Close">✕</button></form>
+  </div>
+</dialog>
+<div class="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="/js/common.js?v=7"></script>
+<script src="/js/page.js?v=1"></script>
+</body>
+</html>
