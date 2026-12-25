@@ -342,7 +342,7 @@ dialog[open] { animation: pop .3s var(--ease-out); }
 /* ── Tablet ── */
 @media (max-width: 1100px) {
   .nav { grid-template-columns: 1fr auto; }
-  .nav__email { display: none; }
+  .nav__email, .nav > span:empty { display: none; } /* two places only: the middle one goes, or the links drop to a second row */
   .tech__wall { grid-template-columns: repeat(6, var(--tile)); }
   .screens__grid { grid-template-columns: repeat(4, 1fr); }
 }
