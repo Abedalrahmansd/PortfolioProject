@@ -189,7 +189,7 @@
     const page = (url) => () => { location.href = url; };
     const CMDS = [
       ['About me', 'Section', to('#about')], ['Work', 'Section', to('#work')], ['Look inside SSociety', 'Section', to('#screens')], ['Contact', 'Section', to('#contact')],
-      ['SSociety case study', 'Page', page('/projects/ssociety')], ['SSociety Campus case study', 'Page', page('/projects/ssociety-campus')],
+      ['SSociety case study', 'Page', page('/projects/ssociety')], ['Uniside case study', 'Page', page('/projects/ssociety-campus')],
       ['Onhand case study', 'Page', page('/projects/onhand')],
       ['NotesApp case study', 'Page', page('/projects/notes')], ['Sharara case study', 'Page', page('/projects/sharara')],
       ['Download the apps', 'Page', page('/download')], ['Writing', 'Page', page('/writing')],
